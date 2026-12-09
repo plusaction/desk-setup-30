@@ -1,0 +1,1050 @@
+/* 데스크셋업 30 — 상품 데이터
+ * 가격 확인일: 2026-12-09 (쿠팡·제조사 공식몰·가격비교 사이트)
+ * affiliateUrl 은 지금은 쿠팡 검색 URL입니다. 광호님의 쿠팡 파트너스
+ * 단축 URL(link.coupang.com/...)로 이 필드만 일괄 교체하면 됩니다.
+ */
+(function () {
+  'use strict';
+
+  var q = function (s) {
+    return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(s);
+  };
+
+  window.CATEGORIES = [
+    { id: 'pc',      name: 'PC·노트북',              icon: 'i-laptop',   blurb: '책상의 두뇌 — 데스크톱·노트북' },
+    { id: 'monitor', name: '모니터·암',              icon: 'i-monitor',  blurb: '화면과 눈높이 — 모니터·모니터암' },
+    { id: 'dock',    name: '독·허브·SSD',            icon: 'i-dock',     blurb: '선을 줄이는 장비 — 도크·저장장치' },
+    { id: 'input',   name: '키보드·마우스',          icon: 'i-keyboard', blurb: '손이 닿는 곳 — 입력장치' },
+    { id: 'desk',    name: '책상·의자·조명·음향',    icon: 'i-chair',    blurb: '몸과 귀 — 책상·의자·조명·오디오' }
+  ];
+
+  window.PRODUCTS = [
+    /* ── PC·노트북 ───────────────────────────────────────────── */
+    {
+      id: 'macbook-pro-14-m6',
+      icon: 'i-laptop',
+      rank: 1,
+      cat: 'pc',
+      brand: 'Apple',
+      name: '맥북 프로 14 M6 (12코어 CPU·12코어 GPU, 32GB, 1TB)',
+      short: '맥북 프로 14 M6 32GB',
+      summary: '영상 편집·로컬 모델까지 한 대로 끝내는 14인치',
+      price: 3970000,
+      listPrice: null,
+      priceSource: 'Apple 공식 스토어',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['칩', 'M6 12코어 CPU · 12코어 GPU'],
+        ['메모리', '32GB 통합 메모리'],
+        ['저장', '1TB SSD'],
+        ['화면', '14.2인치 Liquid Retina XDR'],
+        ['무게', '1.55kg'],
+        ['배터리', '최대 24시간']
+      ],
+      reasons: 'M6 세대 14인치 가운데 32GB·1TB 구성입니다. 영상 편집, 로컬 LLM, 도커 여러 개를 동시에 돌릴 때 생기는 메모리 스왑을 줄이는 것이 목적입니다. 16GB 기본형(329만원)과 68만원 차이인데, 3년 쓰면 월 2만원 수준이라 처음부터 32GB를 고르는 쪽이 합리적입니다.',
+      checkpoints: [
+        '칩·메모리·저장 구성이 주문 옵션과 같은지 확인하세요. 같은 14인치라도 16GB/1TB는 329만원입니다.',
+        '나노텍스처 글래스는 +25만 5천원입니다. 창가나 조명 반사가 심한 자리에서만 값어치가 있습니다.',
+        '무게 1.55kg. 매일 들고 다닌다면 15인치 에어(1.51kg)와 실물 무게를 비교하세요.',
+        '애플케어플러스 가입 여부와 한글 키보드(국내 정품) 표기를 확인하세요.'
+      ],
+      commissionNote: '397만원 단품으로 3% 기준 약 11만 9천원. 노트북은 모니터·도크·SSD로 이어지는 세트 구매가 많아 실질 수익이 더 큽니다.',
+      tags: ['맥북', 'M6', '영상편집', '로컬AI', '32GB', 'macOS'],
+      pair: ['macbook-air-15-m5', 'studio-display-2026'],
+      affiliateUrl: q('Apple 맥북 프로 14 M6 32GB 1TB'),
+      searchQuery: 'Apple 맥북 프로 14 M6 32GB 1TB'
+    },
+    {
+      id: 'rog-zephyrus-g14',
+      icon: 'i-laptop',
+      rank: 2,
+      cat: 'pc',
+      brand: 'ASUS',
+      name: 'ASUS ROG 제피러스 G14 GA403WP (라이젠AI 9 HX 370, RTX 5070, 32GB, 2TB)',
+      short: 'ROG 제피러스 G14',
+      summary: '게임·3D·CUDA까지 책상에서 끝내는 14인치',
+      price: 4500000,
+      listPrice: null,
+      priceSource: '다나와 최저가(구성변경)',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['CPU', 'AMD 라이젠AI 9 HX 370 (12코어)'],
+        ['GPU', 'RTX 5070 8GB (TGP 90W)'],
+        ['메모리', '32GB LPDDR5x'],
+        ['저장', '2TB NVMe'],
+        ['화면', '14인치 2880×1800 OLED 120Hz'],
+        ['무게', '1.5kg']
+      ],
+      reasons: '맥에서 돌지 않는 CUDA·x86 작업이 조금이라도 있다면 이쪽입니다. 32GB·2TB 구성이라 eGPU나 추가 SSD 없이 바로 시작할 수 있고, OLED 120Hz 화면에서 색 작업과 게임을 같이 봅니다.',
+      checkpoints: [
+        '"구성변경상품"은 판매자가 SSD를 교체한 경우가 있습니다. 제조사 AS 가능 여부와 정품 표기를 확인하세요.',
+        'RTX 5070 8GB VRAM. 14B 이상 로컬 모델이나 4K 다중 트랙 편집에는 부족할 수 있습니다.',
+        'OLED는 번인과 반사가 있습니다. 장시간 문서 작업 위주라면 무광 패널 노트북이 낫습니다.',
+        '같은 G14라도 TGP가 90W·115W로 나뉩니다. TGP 표기를 확인하세요.'
+      ],
+      commissionNote: '450만원으로 이 사이트 최고가 품목. 3% 기준 약 13만 5천원이고, 고성능 노트북은 모니터·도크가 함께 팔립니다.',
+      tags: ['게이밍노트북', 'RTX5070', 'CUDA', '3D', 'OLED'],
+      pair: ['dell-u3225qe', 'caldigit-ts5'],
+      affiliateUrl: q('ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB'),
+      searchQuery: 'ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB'
+    },
+    {
+      id: 'galaxy-book5-pro-360',
+      icon: 'i-laptop',
+      rank: 3,
+      cat: 'pc',
+      brand: '삼성전자',
+      name: '삼성 갤럭시북5 프로 360 NT960QHA-K51A (울트라5, 16GB, 512GB)',
+      short: '갤럭시북5 프로 360',
+      summary: '필기·터치가 필요한 16인치 2in1',
+      price: 2649000,
+      listPrice: null,
+      priceSource: '삼성전자 공식 판매점',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['CPU', '인텔 코어 울트라5'],
+        ['메모리', '16GB LPDDR5x'],
+        ['저장', '512GB'],
+        ['화면', '16인치 터치 120Hz, 360도 회전'],
+        ['무게', '1.69kg'],
+        ['OS', '윈도우 11 홈']
+      ],
+      reasons: '회의에서 화면을 돌려 보여주거나 PDF에 펜으로 표시하는 일이 많은 자리입니다. 갤럭시폰·태블릿과 파일·클립보드가 이어지고, 16인치인데 1.69kg이라 들고 다닐 만합니다.',
+      checkpoints: [
+        '울트라5·울트라7, 16GB·32GB 옵션이 많습니다. 모델명(NT960QHA-K51A)까지 확인하세요.',
+        '512GB로 충분한지 보세요. 영상·사진 원본을 두면 금방 찹니다.',
+        '2-in-1 힌지는 편하지만 무게 중심이 위쪽이라 무릎에 올려 쓰기는 불편합니다.',
+        '삼성 공식 판매점인지, 정품 등록·AS 기간(1년)이 어떻게 되는지 확인하세요.'
+      ],
+      commissionNote: '265만원, 3% 기준 약 7만 9천원. 펜·케이스·모니터가 함께 팔리는 구성입니다.',
+      tags: ['갤럭시북', '2in1', '터치', '삼성', '윈도우'],
+      pair: ['benq-pd3225u', 'mx-creative-console'],
+      affiliateUrl: q('삼성 갤럭시북5 프로 360 NT960QHA-K51A'),
+      searchQuery: '삼성 갤럭시북5 프로 360 NT960QHA-K51A'
+    },
+    {
+      id: 'macbook-air-15-m5',
+      icon: 'i-laptop',
+      rank: 4,
+      cat: 'pc',
+      brand: 'Apple',
+      name: '맥북 에어 15 M5 (10코어 CPU·GPU, 16GB, 512GB)',
+      short: '맥북 에어 15 M5',
+      summary: '들고 다니는 15인치, 팬 없이 조용한 작업',
+      price: 2290800,
+      listPrice: 2490000,
+      priceSource: '쿠팡 로켓배송',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['칩', 'M5 10코어 CPU · 10코어 GPU'],
+        ['메모리', '16GB'],
+        ['저장', '512GB SSD'],
+        ['화면', '15.3인치'],
+        ['무게', '1.51kg'],
+        ['배터리', '최대 18시간']
+      ],
+      reasons: '책상에서는 모니터에 물려 쓰고, 외출할 때는 들고 나가는 메인 노트북입니다. 팬이 없어 통화·녹음 중 소음이 없고, 15인치인데 1.5kg이라 가방 부담이 적습니다.',
+      checkpoints: [
+        '16GB/512GB가 기본입니다. 24GB·1TB로 올리면 40만~80만원이 붙습니다.',
+        '팬이 없어 장시간 렌더링·빌드에서는 성능이 제한됩니다. 무거운 작업은 프로나 미니PC로 나누세요.',
+        '단자가 썬더볼트 2개뿐입니다. 허브·독 비용을 총비용에 넣어 계산하세요.',
+        '쿠팡은 색상·재고별 가격 차이가 큽니다. 실버·스타라이트를 같이 비교하세요.'
+      ],
+      commissionNote: '229만원, 3% 기준 약 6만 8,700원. 허브·SSD·모니터로 이어지는 세트 구매의 시작점입니다.',
+      tags: ['맥북에어', 'M5', '15인치', '휴대', 'macOS'],
+      pair: ['caldigit-ts4', 'studio-display-2026'],
+      affiliateUrl: q('Apple 맥북 에어 15 M5 16GB 512GB'),
+      searchQuery: 'Apple 맥북 에어 15 M5 16GB 512GB'
+    },
+    {
+      id: 'mac-mini-m4',
+      icon: 'i-desktop',
+      rank: 5,
+      cat: 'pc',
+      brand: 'Apple',
+      name: 'Apple 맥미니 M4 (10코어 CPU·GPU, 16GB, 512GB)',
+      short: '맥미니 M4',
+      summary: '모니터 뒤에 숨는 책상용 미니 PC',
+      price: 1521000,
+      listPrice: 1679000,
+      priceSource: '쿠팡 로켓배송',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['칩', 'M4 10코어 CPU · 10코어 GPU'],
+        ['메모리', '16GB'],
+        ['저장', '512GB SSD'],
+        ['크기', '12.7cm 각'],
+        ['단자', '썬더볼트4 3, HDMI, 기가비트 랜'],
+        ['무게', '0.67kg']
+      ],
+      reasons: '노트북을 들고 다니면서 책상에는 고정 PC를 두는 구성입니다. 같은 M4라도 발열 여유가 있어 오래 돌리는 빌드·인코딩에 안정적이고, 책상 위를 거의 차지하지 않습니다.',
+      checkpoints: [
+        '모니터·키보드·마우스는 별도입니다. 총비용을 함께 계산하세요.',
+        '16GB로 로컬 모델·도커를 어디까지 돌릴지 먼저 정하세요. 24GB 이상은 주문 옵션입니다.',
+        '512GB는 외장 SSD 전제로 보세요. 사진·영상 원본은 외장으로 빼는 구성이 안전합니다.',
+        '전원 버튼이 아래쪽입니다. 책상 배치와 멀티탭 위치를 미리 정하세요.'
+      ],
+      commissionNote: '152만원, 3% 기준 약 4만 5,600원. 모니터·독·SSD를 한 번에 담는 구성이 많아 세트 수익이 큽니다.',
+      tags: ['맥미니', 'M4', '미니PC', '데스크톱', 'macOS'],
+      pair: ['studio-display-2026', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('Apple 맥미니 M4 16GB 512GB'),
+      searchQuery: 'Apple 맥미니 M4 16GB 512GB'
+    },
+    {
+      id: 'lg-gram-16-2026',
+      icon: 'i-laptop',
+      rank: 6,
+      cat: 'pc',
+      brand: 'LG전자',
+      name: 'LG전자 2026 그램 16 (코어 울트라5, 16GB, 256GB, Free DOS)',
+      short: 'LG 그램 16 2026',
+      summary: '1.2kg대 16인치 사무용',
+      price: 1611000,
+      listPrice: 1850000,
+      priceSource: '쿠팡',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['CPU', '인텔 코어 울트라5'],
+        ['메모리', '16GB'],
+        ['저장', '256GB'],
+        ['화면', '16인치'],
+        ['무게', '약 1.2kg'],
+        ['OS', 'Free DOS (윈도우 미설치)']
+      ],
+      reasons: '하루 종일 들고 다니는 출장·외근용입니다. 16인치인데 1.2kg대라 가방 무게가 확 줄고, 단자와 배터리가 사무용으로 무난합니다.',
+      checkpoints: [
+        'Free DOS 모델입니다. 윈도우 라이선스(약 15만~20만원)와 설치 시간이 따로 듭니다.',
+        '256GB는 문서만 쓰면 되지만 프로그램 몇 개면 부족합니다. 512GB 옵션 가격과 비교하세요.',
+        '2026년형과 2025년형 이름이 비슷합니다. 모델명 16ZD90S-GX5VK를 확인하세요.',
+        '무게는 배터리·어댑터 포함 실측 기준으로 확인하는 게 정확합니다.'
+      ],
+      commissionNote: '161만원, 3% 기준 약 4만 8,300원. 윈도우·오피스·마우스가 함께 팔리는 사무용 구성입니다.',
+      tags: ['그램', 'LG', '16인치', '사무용', '경량'],
+      pair: ['ugreen-revodok-max-213', 'benq-pd3225u'],
+      affiliateUrl: q('LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK'),
+      searchQuery: 'LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK'
+    },
+
+    /* ── 모니터·암 ───────────────────────────────────────────── */
+    {
+      id: 'studio-display-2026',
+      icon: 'i-monitor',
+      rank: 7,
+      cat: 'monitor',
+      brand: 'Apple',
+      name: 'Apple Studio Display 2026 (Nano-texture, 기울기 조절 스탠드)',
+      short: '스튜디오 디스플레이 2026',
+      summary: '맥과 한 몸처럼 쓰는 27인치 5K',
+      price: 2999000,
+      listPrice: null,
+      priceSource: '쿠팡 로켓배송',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['화면', '27인치 5120×2880 (5K)'],
+        ['밝기', '600니트'],
+        ['카메라', '12MP Center Stage'],
+        ['단자', '썬더볼트5, USB-C 3'],
+        ['충전', '노트북 최대 96W'],
+        ['부가', '스피커·마이크 내장']
+      ],
+      reasons: '맥북 한 대를 썬더볼트 케이블 하나로 물려 화면·충전·카메라·스피커를 한 번에 해결합니다. 5K라 맥의 2배 스케일링이 정확히 떨어지고, 나노텍스처는 창가·조명 반사를 크게 줄입니다.',
+      checkpoints: [
+        '나노텍스처는 관리가 까다롭습니다. 전용 천으로만 닦아야 하고 지문이 잘 보입니다.',
+        '스탠드 종류(기울기 / 기울기+높이 / VESA)를 주문 때 확정해야 합니다. 나중에 교체할 수 없습니다.',
+        '60Hz입니다. 게임·고주사율이 필요하면 다른 모니터를 보세요.',
+        '쿠팡 299만원이지만 하이마트 등에서 240만원대 초반에 판매된 기록이 있습니다. 구매 전 최저가를 비교하세요.'
+      ],
+      commissionNote: '300만원, 3% 기준 약 9만원. 맥 사용자의 단일 최대 지출 품목이라 건당 수익이 큽니다.',
+      tags: ['스튜디오디스플레이', '5K', '맥', '나노텍스처', '27인치'],
+      pair: ['mac-mini-m4', 'caldigit-ts5'],
+      affiliateUrl: q('Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드'),
+      searchQuery: 'Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드'
+    },
+    {
+      id: 'lg-32gs95ue',
+      icon: 'i-monitor',
+      rank: 8,
+      cat: 'monitor',
+      brand: 'LG전자',
+      name: 'LG 울트라기어 32GS95UE (32인치 4K OLED 240Hz)',
+      short: '울트라기어 32GS95UE',
+      summary: '4K 240Hz와 FHD 480Hz를 오가는 OLED',
+      price: 1990000,
+      listPrice: 2210000,
+      priceSource: 'LG전자 공식몰(혜택가)',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['화면', '32인치 3840×2160 OLED'],
+        ['주사율', '240Hz (FHD 480Hz 듀얼모드)'],
+        ['응답', '0.03ms(GTG)'],
+        ['밝기', '피크 1300니트 (HDR)'],
+        ['단자', 'DP 1.4, HDMI 2.1 ×2, USB 허브'],
+        ['스탠드', '높이·틸트 조절']
+      ],
+      reasons: '작업은 4K 240Hz로 넓게, 게임은 FHD 480Hz로 바꿔 쓰는 듀얼모드입니다. OLED라 검은 화면이 진하고 응답이 빨라 영상 편집 모니터로도 만족스럽습니다.',
+      checkpoints: [
+        'OLED 번인. 작업 표시줄·고정 창을 오래 두면 잔상 위험이 있어 절전·화면 이동 설정이 필요합니다.',
+        '32인치 4K는 140ppi 수준입니다. 맥의 2배 스케일링만큼 텍스트가 선명하지는 않습니다.',
+        '최저가 기록은 130만원대까지 내려갔습니다. 급하지 않다면 가격 추이를 확인하세요.',
+        '스탠드가 책상 뒤로 20cm 이상 나옵니다. 책상 깊이 70cm 이상을 권합니다.'
+      ],
+      commissionNote: '199만원, 3% 기준 약 5만 9,700원. 모니터암·케이블·조명이 함께 붙는 카테고리입니다.',
+      tags: ['OLED', '4K', '240Hz', '게이밍모니터', 'LG'],
+      pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('LG 울트라기어 32GS95UE'),
+      searchQuery: 'LG 울트라기어 32GS95UE'
+    },
+    {
+      id: 'dell-u3225qe',
+      icon: 'i-monitor',
+      rank: 9,
+      cat: 'monitor',
+      brand: 'Dell',
+      name: 'Dell 울트라샤프 U3225QE (32인치 4K 120Hz, 썬더볼트 허브)',
+      short: '델 U3225QE',
+      summary: '모니터가 곧 도킹스테이션인 32인치',
+      price: 1299000,
+      listPrice: 1495000,
+      priceSource: '쿠팡',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['화면', '31.5인치 3840×2160 IPS Black'],
+        ['주사율', '120Hz'],
+        ['명암비', '3000:1'],
+        ['단자', '썬더볼트4, HDMI 2.1, DP 1.4, 2.5GbE'],
+        ['충전', 'USB PD'],
+        ['스탠드', '높이·피벗·스위블']
+      ],
+      reasons: '노트북을 썬더볼트 한 가닥으로 물리면 화면·랜·USB·충전이 한 번에 됩니다. IPS Black이라 사무실 조명에서 검은 배경 대비가 좋고, 120Hz라 스크롤이 부드럽습니다.',
+      checkpoints: [
+        '노트북이 썬더볼트4/USB4인지 확인하세요. USB-C만 있으면 화면 출력·충전이 제한됩니다.',
+        'PD 충전 전력이 노트북 어댑터보다 충분한지 확인하세요.',
+        '4K 120Hz를 쓰려면 케이블·포트 규격(HDMI 2.1 또는 TB4)을 맞춰야 합니다.',
+        '무결점·불량 교환 조건을 판매처별로 확인하세요.'
+      ],
+      commissionNote: '130만원, 3% 기준 약 3만 9,000원. 도킹스테이션을 따로 사지 않아도 되어 세트 구성이 단순해집니다.',
+      tags: ['델', '4K', '120Hz', '썬더볼트', 'IPS Black'],
+      pair: ['caldigit-ts4', 'ergotron-hx'],
+      affiliateUrl: q('델 울트라샤프 U3225QE'),
+      searchQuery: '델 울트라샤프 U3225QE'
+    },
+    {
+      id: 'benq-pd3225u',
+      icon: 'i-monitor',
+      rank: 10,
+      cat: 'monitor',
+      brand: 'BenQ',
+      name: '벤큐 PD3225U (32인치 4K, 썬더볼트3, 무결점)',
+      short: '벤큐 PD3225U',
+      summary: '색 정확도와 KVM까지 챙긴 디자이너 모니터',
+      price: 1690000,
+      listPrice: 1990000,
+      priceSource: '벤큐 공식 판매점',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['화면', '32인치 3840×2160 IPS Black'],
+        ['색역', 'DCI-P3 98%, sRGB 99%'],
+        ['주사율', '60Hz'],
+        ['단자', '썬더볼트3(85W), HDMI, DP'],
+        ['부가', 'KVM 스위치, 데이지체인'],
+        ['스탠드', '높이·피벗·스위블']
+      ],
+      reasons: '맥과 윈도우 두 대를 한 모니터에 물리고 키보드·마우스를 KVM으로 오가는 자리입니다. 썬더볼트3 데이지체인으로 모니터를 하나 더 연결할 수 있고, 무결점 보증이 붙습니다.',
+      checkpoints: [
+        '60Hz입니다. 게임·영상 프리뷰 위주라면 120Hz 모델이 낫습니다.',
+        'KVM은 USB-C 입력 기준입니다. 두 대의 케이블·포트 구성을 미리 그려보세요.',
+        '썬더볼트3 85W는 16인치 맥북 프로(140W)에는 충전이 부족합니다.',
+        '무결점 보증은 판매처·제조사 조건을 확인하세요. 병행수입은 제외될 수 있습니다.'
+      ],
+      commissionNote: '169만원, 3% 기준 약 5만 700원. 모니터암·캘리브레이터가 세트로 붙습니다.',
+      tags: ['벤큐', '디자이너', '4K', 'KVM', '썬더볼트3'],
+      pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('벤큐 PD3225U'),
+      searchQuery: '벤큐 PD3225U'
+    },
+    {
+      id: 'odyssey-oled-g8',
+      icon: 'i-monitor',
+      rank: 11,
+      cat: 'monitor',
+      brand: '삼성전자',
+      name: '삼성 오디세이 OLED G8 LS34DG852 (34인치 울트라와이드 175Hz)',
+      short: '오디세이 OLED G8',
+      summary: '한 화면에 창 세 개, 34인치 OLED',
+      price: 1352489,
+      listPrice: 1600000,
+      priceSource: '에누리 최저가',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['화면', '34인치 3440×1440 OLED'],
+        ['주사율', '175Hz'],
+        ['응답', '0.03ms(GTG)'],
+        ['곡률', '1800R'],
+        ['부가', '스피커·스마트TV 내장, HDR10+'],
+        ['단자', 'HDMI 2.1, DP 1.4']
+      ],
+      reasons: '16:9 두 개를 붙인 폭이라 코드·문서·슬랙을 한 번에 놓을 수 있습니다. OLED라 검은 배경이 깊고, 스피커와 스마트 기능이 내장돼 케이블이 줄어듭니다.',
+      checkpoints: [
+        '3440×1440은 4K보다 세로가 짧습니다. 세로로 긴 문서 작업에는 불리합니다.',
+        '커브드 1800R. 직선 위주 디자인 작업에서는 왜곡이 신경 쓰일 수 있습니다.',
+        'OLED 번인과 휘도. 밝은 사무실에서는 250니트가 어둡게 느껴질 수 있습니다.',
+        '스탠드가 크고 무겁습니다(7.5kg). 모니터암은 고중량 모델이 필요합니다.'
+      ],
+      commissionNote: '약 135만원, 3% 기준 약 4만 600원. 고중량 모니터암·케이블이 함께 팔립니다.',
+      tags: ['울트라와이드', 'OLED', '삼성', '34인치', '175Hz'],
+      pair: ['ergotron-hx', 'sonos-era-300'],
+      affiliateUrl: q('삼성 오디세이 OLED G8 LS34DG852'),
+      searchQuery: '삼성 오디세이 OLED G8 LS34DG852'
+    },
+    {
+      id: 'ergotron-hx',
+      icon: 'i-arm',
+      rank: 12,
+      cat: 'monitor',
+      brand: 'Ergotron',
+      name: '어고트론 HX 싱글 모니터암 45-475-216',
+      short: '어고트론 HX',
+      summary: '19kg까지 버티는 초고중량 모니터암',
+      price: 394000,
+      listPrice: 552000,
+      priceSource: '오늘의집',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['지원', '최대 49인치, 9.1~19.1kg'],
+        ['클램프', '상판 두께 1~6.6cm'],
+        ['리프트', '상하 29cm'],
+        ['각도', '틸트 75°, 팬 180°, 회전 360°'],
+        ['보증', '10년']
+      ],
+      reasons: '32인치 OLED나 34인치 울트라와이드처럼 무거운 모니터를 책상에서 띄우는 용도입니다. 가스 스프링이 아닌 Constant Force 방식이라 무게가 있어도 미세 조정이 됩니다.',
+      checkpoints: [
+        '책상 상판 두께와 재질을 확인하세요. 1~6.6cm 클램프가 들어가야 하고, 얇은 상판은 보강판이 필요합니다.',
+        '모니터 무게·VESA 규격을 확인하세요. 9.1kg 미만이면 LX로 충분합니다.',
+        '49인치·곡면은 깊이 때문에 별도 틸트 피벗이 필요할 수 있습니다.',
+        '암이 뒤로 나가는 거리만큼 책상과 벽 간격을 확보하세요.'
+      ],
+      commissionNote: '39만원, 3% 기준 약 1만 1,800원. 모니터와 함께 사는 비율이 높아 세트 건당 수익이 커집니다.',
+      tags: ['모니터암', '어고트론', '고중량', '데스크셋업'],
+      pair: ['lg-32gs95ue', 'odyssey-oled-g8'],
+      affiliateUrl: q('어고트론 HX 45-475-216'),
+      searchQuery: '어고트론 HX 45-475-216'
+    },
+
+    /* ── 독·허브·SSD ────────────────────────────────────────── */
+    {
+      id: 'caldigit-ts5',
+      icon: 'i-dock',
+      rank: 13,
+      cat: 'dock',
+      brand: 'CalDigit',
+      name: '칼디짓 TS5 썬더볼트5 도킹스테이션 (15포트)',
+      short: '칼디짓 TS5',
+      summary: '맥북 프로 140W 충전까지 되는 TB5 독',
+      price: 699000,
+      listPrice: 729000,
+      priceSource: 'SSG',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['포트', '15개'],
+        ['썬더볼트', 'TB5 4개 (80Gbps, 부스트 120Gbps)'],
+        ['충전', '노트북 최대 140W'],
+        ['네트워크', '2.5GbE'],
+        ['카드', 'SD·microSD UHS-II'],
+        ['출력', '최대 8K, 쿼드 디스플레이']
+      ],
+      reasons: '책상에 앉아 케이블 한 개만 꽂으면 모니터 2대·랜·SD·오디오·충전이 동시에 됩니다. 140W라 16인치 맥북 프로도 독으로 충전되고, TB5에서는 외장 SSD가 6,200MB/s까지 나옵니다.',
+      checkpoints: [
+        '썬더볼트5 성능은 TB5/USB4 v2 호스트에서만 나옵니다. M4 이하 맥은 TB4 속도로 동작합니다.',
+        '140W는 16인치 맥북 프로 기준입니다. 14인치·에어는 필요한 만큼만 충전합니다.',
+        '모니터는 남는 TB5 포트에 연결해야 합니다. USB-C/A 포트는 데이터 전용입니다.',
+        '국내 정식 유통·AS 여부를 확인하세요. 해외구매는 RMA가 번거롭습니다.'
+      ],
+      commissionNote: '70만원, 3% 기준 약 2만 1,000원. 도크는 모니터·SSD·케이블을 연쇄 구매시키는 허브 상품입니다.',
+      tags: ['도킹스테이션', '썬더볼트5', '칼디짓', '140W', '맥'],
+      pair: ['studio-display-2026', 'samsung-t9-4tb'],
+      affiliateUrl: q('칼디짓 TS5 썬더볼트5 도킹스테이션'),
+      searchQuery: '칼디짓 TS5 썬더볼트5 도킹스테이션'
+    },
+    {
+      id: 'caldigit-ts4',
+      icon: 'i-dock',
+      rank: 14,
+      cat: 'dock',
+      brand: 'CalDigit',
+      name: '칼디짓 TS4 썬더볼트4 도킹스테이션 (18포트)',
+      short: '칼디짓 TS4',
+      summary: '아직 TB5가 필요 없다면 이쪽',
+      price: 599000,
+      listPrice: null,
+      priceSource: '쿠팡 로켓배송',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['포트', '18개'],
+        ['썬더볼트', 'TB4 3개 (40Gbps)'],
+        ['충전', '노트북 98W'],
+        ['네트워크', '2.5GbE'],
+        ['카드', 'SD·microSD'],
+        ['출력', '8K·6K 디스플레이']
+      ],
+      reasons: 'TB5 독이 70만원일 때, 40Gbps면 충분한 구성이라면 10만원을 아끼는 선택입니다. 포트 수는 오히려 TS4가 더 많아(18개) USB-A 주변기기가 많은 책상에 유리합니다.',
+      checkpoints: [
+        '98W 충전입니다. 16인치 맥북 프로를 최대 속도로 충전하려면 부족합니다.',
+        '포트 수만 보고 고르면 안 됩니다. 4K 60Hz 듀얼 출력 조합을 확인하세요.',
+        '중고·병행이 많은 모델입니다. 정품 박스·보증서를 확인하세요.',
+        '발열이 있습니다. 세로형이라 통풍되는 자리에 두세요.'
+      ],
+      commissionNote: '60만원, 3% 기준 약 1만 8,000원. 도크 하나로 주변기기 3~4개가 함께 팔립니다.',
+      tags: ['도킹스테이션', '썬더볼트4', '칼디짓', '18포트'],
+      pair: ['dell-u3225qe', 'samsung-t9-4tb'],
+      affiliateUrl: q('칼디짓 TS4 썬더볼트4 도킹스테이션'),
+      searchQuery: '칼디짓 TS4 썬더볼트4 도킹스테이션'
+    },
+    {
+      id: 'ugreen-revodok-max-213',
+      icon: 'i-dock',
+      rank: 15,
+      cat: 'dock',
+      brand: 'UGREEN',
+      name: '유그린 Revodok Max 213 13-in-1 썬더볼트4 독',
+      short: '유그린 Revodok Max 213',
+      summary: '4K 듀얼·2.5G 랜·90W 충전을 한 번에',
+      price: 419986,
+      listPrice: null,
+      priceSource: '유그린 공식몰',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['포트', '13개'],
+        ['썬더볼트', 'TB4 40Gbps'],
+        ['충전', '노트북 90W'],
+        ['네트워크', '2.5GbE'],
+        ['출력', '듀얼 4K60 또는 8K30'],
+        ['어댑터', '180W GaN 포함']
+      ],
+      reasons: '칼디짓보다 20만원 가까이 싸면서 듀얼 4K·2.5G 랜·SD를 다 갖췄습니다. 윈도우 노트북과 맥을 같이 쓰는 책상에서 무난한 선택입니다.',
+      checkpoints: [
+        '90W 충전입니다. 16인치 맥북 프로나 고성능 윈도우 노트북에는 부족할 수 있습니다.',
+        '듀얼 4K 60Hz는 호스트가 지원해야 합니다. 맥 기본형은 외부 모니터 수 제한이 있습니다.',
+        'SD 4.0(UHS-II)인지 확인하세요. 저가 허브는 UHS-I입니다.',
+        '국내 AS 창구가 있는 정품인지 확인하세요.'
+      ],
+      commissionNote: '42만원, 3% 기준 약 1만 2,600원. 가성비 도크라 전환은 좋지만 단가가 낮은 편입니다.',
+      tags: ['허브', '도킹스테이션', '유그린', '2.5G', '90W'],
+      pair: ['lg-gram-16-2026', 'samsung-t9-4tb'],
+      affiliateUrl: q('유그린 Revodok Max 213 썬더볼트4'),
+      searchQuery: '유그린 Revodok Max 213 썬더볼트4'
+    },
+    {
+      id: 'synology-ds925plus',
+      icon: 'i-nas',
+      rank: 16,
+      cat: 'dock',
+      brand: 'Synology',
+      name: '시놀로지 DS925+ (4베이 NAS, 하드 미포함)',
+      short: '시놀로지 DS925+',
+      summary: '책상 옆 사진·영상·백업 서버',
+      price: 1298000,
+      listPrice: null,
+      priceSource: '쿠팡 로켓배송',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['베이', '4베이 (DX525로 9베이 확장)'],
+        ['CPU', 'AMD 라이젠 V1500B 4코어 8스레드'],
+        ['메모리', 'DDR4 ECC 4GB (최대 32GB)'],
+        ['캐시', 'M.2 NVMe 슬롯 2개'],
+        ['네트워크', '2.5GbE 2개'],
+        ['보증', '3년']
+      ],
+      reasons: '원본 사진·영상이 쌓이는 책상이라면 외장 SSD 여러 개보다 NAS 한 대가 낫습니다. 2.5GbE 두 개로 백업과 작업 공유를 동시에 하고, M.2 두 개로 캐시·고속 볼륨을 구성할 수 있습니다.',
+      checkpoints: [
+        '하드는 별도입니다. 4베이 8TB×2에 백업용까지 넣으면 총 200만원 이상이 됩니다.',
+        'ECC 메모리와 시놀로지 정품 하드만 보증 대상입니다. 호환 목록을 확인하세요.',
+        '2.5GbE를 쓰려면 공유기와 PC 랜도 2.5G여야 합니다.',
+        '소음 20.5dB. 침실 책상이면 두는 위치를 고민하세요.'
+      ],
+      commissionNote: '130만원, 3% 기준 약 3만 8,900원. 하드디스크 4개가 함께 팔려 실제 수익은 훨씬 큽니다.',
+      tags: ['NAS', '시놀로지', '백업', '2.5GbE', '저장장치'],
+      pair: ['samsung-9100-pro-4tb', 'samsung-t9-4tb'],
+      affiliateUrl: q('시놀로지 DS925+ 4베이 NAS'),
+      searchQuery: '시놀로지 DS925+ 4베이 NAS'
+    },
+    {
+      id: 'samsung-t9-4tb',
+      icon: 'i-drive',
+      rank: 17,
+      cat: 'dock',
+      brand: '삼성전자',
+      name: '삼성 포터블 SSD T9 4TB (MU-PG4T0B)',
+      short: '삼성 T9 4TB',
+      summary: '2,000MB/s, 주머니에 들어가는 4TB',
+      price: 1471500,
+      listPrice: 1635000,
+      priceSource: '컴퓨존(혜택가)',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['용량', '4TB'],
+        ['인터페이스', 'USB 3.2 Gen2x2 (20Gbps)'],
+        ['속도', '읽기·쓰기 최대 2,000MB/s'],
+        ['무게', '122g'],
+        ['보안', 'AES 256 암호화'],
+        ['보증', '5년']
+      ],
+      reasons: '영상 원본과 프로젝트 파일을 들고 다니며 옮기는 자리입니다. 4TB면 4K 프로젝트 두세 개는 여유 있고, 20Gbps 포트에서 2,000MB/s가 나옵니다.',
+      checkpoints: [
+        'USB 3.2 Gen2x2(20Gbps)는 그 포트가 있는 PC에서만 나옵니다. 맥은 10Gbps로 동작합니다.',
+        '4TB는 2TB의 두 배 이상 가격입니다. 실제 필요한 용량부터 정하세요.',
+        '장시간 쓰면 표면이 뜨거워집니다. 방열 케이스를 함께 보세요.',
+        '정품(국내)과 병행 가격 차이를 확인하세요. 5년 보증은 정품 기준입니다.'
+      ],
+      commissionNote: '147만원, 3% 기준 약 4만 4,100원. SSD 단품으로 이 정도 수익이 나오는 고단가 품목입니다.',
+      tags: ['외장SSD', '삼성', '4TB', 'USB3.2', '영상'],
+      pair: ['samsung-9100-pro-4tb', 'caldigit-ts5'],
+      affiliateUrl: q('삼성 포터블 SSD T9 4TB MU-PG4T0B'),
+      searchQuery: '삼성 포터블 SSD T9 4TB MU-PG4T0B'
+    },
+    {
+      id: 'samsung-9100-pro-4tb',
+      icon: 'i-drive',
+      rank: 18,
+      cat: 'dock',
+      brand: '삼성전자',
+      name: '삼성 9100 PRO NVMe SSD 4TB (MZ-VAP4T0BW)',
+      short: '삼성 9100 PRO 4TB',
+      summary: 'PCIe 5.0, 14,800MB/s 내장 4TB',
+      price: 1905600,
+      listPrice: 1985000,
+      priceSource: 'SSG(정품)',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['인터페이스', 'PCIe 5.0 x4'],
+        ['용량', '4TB TLC'],
+        ['속도', '읽기 14,800 / 쓰기 13,400MB/s'],
+        ['DRAM', '4GB'],
+        ['내구성', 'TBW 2,400TB'],
+        ['보증', '5년']
+      ],
+      reasons: '맥미니·미니PC·데스크톱의 내부 저장을 한 번에 4TB로 만듭니다. PCIe 5.0이라 대용량 프로젝트 로딩이 체감으로 빠르고, TBW 2,400이라 영상 작업도 버팁니다.',
+      checkpoints: [
+        'PCIe 5.0 슬롯과 방열판이 필요합니다. 노트북은 발열로 속도가 떨어질 수 있습니다.',
+        '맥은 내장 SSD 교체가 불가능합니다. 이 제품은 윈도우·리눅스 PC/PS5용입니다.',
+        '방열판 포함·미포함 모델을 구분하세요.',
+        '정품과 병행 가격 차가 큽니다(150만원대 후반 vs 190만원). AS 조건을 확인하세요.'
+      ],
+      commissionNote: '190만원, 3% 기준 약 5만 7,200원. 저장장치 단품으로 건당 수익이 큰 드문 품목입니다.',
+      tags: ['NVMe', 'SSD', 'PCIe5', '삼성', '4TB'],
+      pair: ['mac-mini-m4', 'synology-ds925plus'],
+      affiliateUrl: q('삼성 9100 PRO 4TB MZ-VAP4T0BW'),
+      searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW'
+    },
+
+    /* ── 키보드·마우스 ───────────────────────────────────────── */
+    {
+      id: 'rog-azoth',
+      icon: 'i-keyboard',
+      rank: 19,
+      cat: 'input',
+      brand: 'ASUS',
+      name: 'ASUS ROG 아조스 화이트 (NX Snow, PBT, 무선)',
+      short: 'ROG 아조스',
+      summary: 'OLED 창과 노브가 달린 75% 기계식',
+      price: 419000,
+      listPrice: null,
+      priceSource: '에누리 최저가',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['배열', '83키 75%'],
+        ['스위치', 'ROG NX Snow 리니어 40g'],
+        ['키캡', 'PBT 이중사출'],
+        ['연결', '2.4G·블루투스·USB-C'],
+        ['부가', 'OLED 디스플레이, 노브, 핫스왑'],
+        ['구조', '가스켓 마운트']
+      ],
+      reasons: '책상에서 손이 가장 많이 가는 물건입니다. 75%라 마우스 공간을 남기고, 노브로 볼륨·줌을, OLED로 상태를 확인합니다. 핫스왑이라 스위치를 바꿔 취향을 맞출 수 있습니다.',
+      checkpoints: [
+        '한글 각인이 없습니다(영문). 한영 키 위치와 각인을 확인하세요.',
+        'NX Snow(리니어 40g)와 Storm(클릭 65g) 두 가지입니다. 타건감이 완전히 다릅니다.',
+        '75%는 숫자패드와 일부 키가 없습니다. 엑셀 숫자 입력이 많으면 불편합니다.',
+        '무게 1.2kg. 무릎에 올려 쓰기에는 무겁습니다.'
+      ],
+      commissionNote: '42만원, 3% 기준 약 1만 2,600원. 키캡·스위치·손목받침이 함께 팔립니다.',
+      tags: ['기계식키보드', 'ASUS', 'ROG', '75%', '무선'],
+      pair: ['gpro-superlight-2-dex', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('ASUS ROG 아조스 화이트 NX Snow'),
+      searchQuery: 'ASUS ROG 아조스 화이트 NX Snow'
+    },
+    {
+      id: 'blackwidow-v4-pro',
+      icon: 'i-keyboard',
+      rank: 20,
+      cat: 'input',
+      brand: 'Razer',
+      name: '레이저 블랙위도우 V4 프로 (한글, 유선)',
+      short: '블랙위도우 V4 프로',
+      summary: '다이얼·매크로키 달린 풀배열',
+      price: 349000,
+      listPrice: null,
+      priceSource: '레이저코리아 공식 판매점',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['배열', '풀배열 109키'],
+        ['스위치', 'Razer 그린(클릭)·옐로우(리니어)'],
+        ['부가', '커맨드 다이얼, 매크로키 8개'],
+        ['조명', 'RGB'],
+        ['구성', '손목받침 포함'],
+        ['연결', '유선 USB-C']
+      ],
+      reasons: '편집·개발 단축키를 키에 직접 붙이는 자리입니다. 다이얼로 타임라인·볼륨을 돌리고, 매크로키 8개로 반복 작업을 줄입니다. 손목받침이 기본 포함입니다.',
+      checkpoints: [
+        '그린 축은 클릭음이 큽니다. 사무실·통화 중이면 옐로우(리니어)나 저소음 축을 고르세요.',
+        '풀배열은 폭 45cm 이상입니다. 책상 폭과 마우스 공간을 계산하세요.',
+        '유선 전용입니다. 무선이 필요하면 다른 모델을 보세요.',
+        '전용 소프트웨어(시냅스) 설치가 필요합니다. 회사 PC의 설치 제한을 확인하세요.'
+      ],
+      commissionNote: '35만원, 3% 기준 약 1만 500원. 게이밍 키보드는 마우스·패드 동반 구매가 많습니다.',
+      tags: ['기계식키보드', '레이저', '풀배열', '매크로', '게이밍'],
+      pair: ['gpro-superlight-2-dex', 'rog-azoth'],
+      affiliateUrl: q('레이저 블랙위도우 V4 프로 한글'),
+      searchQuery: '레이저 블랙위도우 V4 프로 한글'
+    },
+    {
+      id: 'keychron-q13-pro-max',
+      icon: 'i-keyboard',
+      rank: 21,
+      cat: 'input',
+      brand: 'Keychron',
+      name: '키크론 Q13 Pro Max (앨리스 배열, 알루미늄 무선)',
+      short: '키크론 Q13 Pro Max',
+      summary: '손목이 편한 앨리스 배열 커스텀',
+      price: 269000,
+      listPrice: 325000,
+      priceSource: '키크론 공식몰',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['배열', '앨리스(Alice) 배열'],
+        ['바디', '알루미늄'],
+        ['연결', '2.4G·블루투스·USB-C'],
+        ['부가', '핫스왑, RGB, 노브'],
+        ['구조', '가스켓 마운트'],
+        ['펌웨어', 'QMK/VIA']
+      ],
+      reasons: '일반 배열에서 손목이 꺾이는 느낌이 있다면 앨리스가 답입니다. 양쪽이 벌어진 배열이라 손목이 자연스럽고, 알루미늄 바디라 타건이 단단합니다. QMK로 키맵을 직접 짤 수 있습니다.',
+      checkpoints: [
+        '앨리스 배열은 적응에 1~2주 걸립니다. 첫 기계식으로는 권하지 않습니다.',
+        '한글 각인 옵션을 확인하세요. 기본은 영문입니다.',
+        '알루미늄이라 무겁고 소리가 울립니다. 사무실이면 흡음재·스위치 선택이 중요합니다.',
+        '2.4G 동글과 블루투스 전환 방식을 확인하세요.'
+      ],
+      commissionNote: '27만원, 3% 기준 약 8,100원. 키캡·스위치·윤활 세트가 함께 팔리는 커스텀 카테고리입니다.',
+      tags: ['키크론', '앨리스', '기계식키보드', 'QMK', '알루미늄'],
+      pair: ['gpro-superlight-2-dex', 'mx-creative-console'],
+      affiliateUrl: q('키크론 Q13 Pro Max'),
+      searchQuery: '키크론 Q13 Pro Max'
+    },
+    {
+      id: 'mx-creative-console',
+      icon: 'i-dial',
+      rank: 22,
+      cat: 'input',
+      brand: 'Logitech',
+      name: '로지텍 MX Creative Console (키패드+다이얼)',
+      short: 'MX 크리에이티브 콘솔',
+      summary: '포토샵·프리미어 단축키를 손끝에',
+      price: 318400,
+      listPrice: null,
+      priceSource: 'G마켓',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['조작', 'LCD 버튼 9개 + 다이얼'],
+        ['연결', '유선 USB-C'],
+        ['소프트웨어', 'Loupedeck'],
+        ['프리셋', 'Photoshop·Premiere·Lightroom·Figma'],
+        ['지원', '맥·윈도우']
+      ],
+      reasons: '편집 프로그램의 반복 동작을 물리 버튼으로 옮깁니다. 액정에 아이콘이 보여 어떤 앱에서든 헷갈리지 않고, 다이얼로 브러시 크기·타임라인을 돌립니다.',
+      checkpoints: [
+        '유선 전용입니다. 책상 케이블 정리 계획이 필요합니다.',
+        '지원 앱 목록을 확인하세요. 주력 앱이 프리셋에 없으면 직접 매핑해야 합니다.',
+        '키보드 단축키와 중복됩니다. 워크플로를 먼저 정하고 사는 게 좋습니다.',
+        '정품·한글 지원 여부를 확인하세요.'
+      ],
+      commissionNote: '32만원, 3% 기준 약 9,600원. 크리에이터 책상에서 스트림덱·암·조명이 연쇄로 붙습니다.',
+      tags: ['매크로패드', '로지텍', '크리에이터', '포토샵', '프리미어'],
+      pair: ['studio-display-2026', 'keychron-q13-pro-max'],
+      affiliateUrl: q('로지텍 MX Creative Console'),
+      searchQuery: '로지텍 MX Creative Console'
+    },
+    {
+      id: 'magic-keyboard-touch-id',
+      icon: 'i-keyboard',
+      rank: 23,
+      cat: 'input',
+      brand: 'Apple',
+      name: 'Apple 매직 키보드 (Touch ID·숫자 키패드, 한국어, USB-C)',
+      short: '매직 키보드 Touch ID',
+      summary: '맥 잠금해제·결제를 키 하나로',
+      price: 249000,
+      listPrice: null,
+      priceSource: 'Apple 공식 스토어',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['배열', '110키 풀배열'],
+        ['생체인증', 'Touch ID'],
+        ['연결', '블루투스, USB-C 충전'],
+        ['각인', '한국어'],
+        ['두께', '1.09cm'],
+        ['무게', '369g']
+      ],
+      reasons: '맥미니·맥 스튜디오에 물려 쓰는 키보드입니다. Touch ID로 잠금해제·Apple Pay·비밀번호 관리자를 지문으로 처리하고, 숫자패드가 있어 엑셀·회계 작업이 편합니다.',
+      checkpoints: [
+        'Touch ID는 Apple 실리콘 맥에서만 동작합니다. 인텔 맥·윈도우에서는 일반 키보드입니다.',
+        '풀배열이라 폭 42cm입니다. 마우스 공간을 계산하세요.',
+        '키감은 펜타그래프입니다. 기계식에 익숙하면 얕게 느껴집니다.',
+        '최저가가 22만원대까지 내려갑니다. 색상(화이트/블랙)별 가격을 확인하세요.'
+      ],
+      commissionNote: '25만원, 3% 기준 약 7,500원. 맥미니·스튜디오 구매 시 함께 담기는 비율이 높습니다.',
+      tags: ['매직키보드', '애플', 'TouchID', '맥', '숫자패드'],
+      pair: ['mac-mini-m4', 'studio-display-2026'],
+      affiliateUrl: q('Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A'),
+      searchQuery: 'Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A'
+    },
+    {
+      id: 'gpro-superlight-2-dex',
+      icon: 'i-mouse',
+      rank: 24,
+      cat: 'input',
+      brand: 'Logitech',
+      name: '로지텍 G PRO X SUPERLIGHT 2 DEX',
+      short: 'G PRO X SUPERLIGHT 2 DEX',
+      summary: '60g, 8,000Hz 무선 게이밍 마우스',
+      price: 219000,
+      listPrice: null,
+      priceSource: '로지텍 공식 판매점',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['무게', '60g'],
+        ['센서', 'HERO 2, 44,000DPI'],
+        ['폴링', '8,000Hz'],
+        ['스위치', 'LIGHTFORCE 하이브리드'],
+        ['연결', '2.4G 전용동글'],
+        ['보증', '2년']
+      ],
+      reasons: '손목 부담을 줄이는 가장 확실한 방법은 마우스를 가볍게 만드는 것입니다. 60g에 8,000Hz라 포인터가 즉각 따라오고, DEX는 오른손 비대칭 그립용입니다.',
+      checkpoints: [
+        '8,000Hz는 전용 동글과 고성능 PC에서만 나옵니다. 배터리 소모가 커집니다.',
+        'DEX는 비대칭·오른손 전용입니다. 왼손 사용자는 다른 모델을 보세요.',
+        '클릭 스위치가 가볍습니다. 오클릭이 잦으면 설정을 조정하세요.',
+        '국내 정품 보증(2년)인지 확인하세요.'
+      ],
+      commissionNote: '22만원, 3% 기준 약 6,600원. 마우스패드·허브가 함께 팔리지만 단가는 낮은 편입니다.',
+      tags: ['마우스', '로지텍', '무선', '60g', '게이밍'],
+      pair: ['rog-azoth', 'mx-creative-console'],
+      affiliateUrl: q('로지텍 G PRO X SUPERLIGHT 2 DEX'),
+      searchQuery: '로지텍 G PRO X SUPERLIGHT 2 DEX'
+    },
+
+    /* ── 책상·의자·조명·음향 ─────────────────────────────────── */
+    {
+      id: 'aeron-b',
+      icon: 'i-chair',
+      rank: 25,
+      cat: 'desk',
+      brand: 'Herman Miller',
+      name: '허먼밀러 뉴 에어론 체어 (풀, B 사이즈)',
+      short: '뉴 에어론 B',
+      summary: '12년 쓰는 메쉬 의자의 기준',
+      price: 2584000,
+      listPrice: null,
+      priceSource: '현대백화점·공식딜러',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['등판', '8Z 펠리클 메쉬'],
+        ['요추', 'PostureFit SL'],
+        ['팔걸이', '4방향 조절'],
+        ['좌판', '높이·깊이·틸트'],
+        ['사이즈', 'B (160~180cm)'],
+        ['보증', '12년']
+      ],
+      reasons: '하루 8시간 앉는 사람에게 의자는 가구가 아니라 장비입니다. 메쉬가 열을 빼고 요추 지지가 허리를 받쳐줍니다. 12년 보증이라 3년마다 바꾸는 저가 의자보다 총비용이 낮을 수 있습니다.',
+      checkpoints: [
+        'A(160cm 이하)·B(160~180cm)·C(180cm 이상) 사이즈가 있습니다. 키로 고르면 됩니다.',
+        '12년 보증은 정품·공식딜러 등록 기준입니다. 병행은 보증이 짧을 수 있습니다.',
+        '완제품 배송인지, 엘리베이터·계단 추가비가 있는지 확인하세요.',
+        '반품 시 왕복 배송비가 큽니다. 쇼룸에서 앉아보고 사는 게 안전합니다.'
+      ],
+      commissionNote: '258만원, 3% 기준 약 7만 7,500원. 의자 하나로 월 최대 수익권에 들어가는 품목입니다.',
+      tags: ['의자', '허먼밀러', '에어론', '메쉬', '인체공학'],
+      pair: ['flexispot-e7-pro', 'ergotron-hx'],
+      affiliateUrl: q('허먼밀러 뉴 에어론 체어 B 사이즈'),
+      searchQuery: '허먼밀러 뉴 에어론 체어 B 사이즈'
+    },
+    {
+      id: 'steelcase-leap-v2',
+      icon: 'i-chair',
+      rank: 26,
+      cat: 'desk',
+      brand: 'Steelcase',
+      name: '스틸케이스 립 V2 (Leap V2)',
+      short: '스틸케이스 립 V2',
+      summary: '등판이 척추를 따라 휘는 의자',
+      price: 1755000,
+      listPrice: null,
+      priceSource: '프론티어코리아(공식딜러)',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['등판', 'LiveBack'],
+        ['좌판', '시트 슬라이드(깊이 조절)'],
+        ['팔걸이', '4D 조절'],
+        ['요추', '높이 조절'],
+        ['보증', '12년'],
+        ['조립', '국내 조립']
+      ],
+      reasons: '에어론이 메쉬라면 립은 패브릭 쿠션입니다. 등판이 부위별로 따로 휘어 허리·등을 따라가고, 젖힐 때 좌판이 앞으로 나와 모니터와의 거리가 유지됩니다.',
+      checkpoints: [
+        '패브릭은 여름에 더울 수 있습니다. 통풍을 중시하면 메쉬를 보세요.',
+        '사이즈·컬러·팔걸이 옵션을 주문할 때 확정해야 합니다. 교체가 안 됩니다.',
+        '12년 보증 조건과 국내 AS 창구를 확인하세요.',
+        '재고·납기를 확인하세요. 커스터마이징은 4~8주 걸립니다.'
+      ],
+      commissionNote: '176만원, 3% 기준 약 5만 2,700원. 의자+데스크매트+모니터암 세트 전환이 잘 됩니다.',
+      tags: ['의자', '스틸케이스', '립', '인체공학', '패브릭'],
+      pair: ['flexispot-e7-pro', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('스틸케이스 립 V2 Leap V2'),
+      searchQuery: '스틸케이스 립 V2 Leap V2'
+    },
+    {
+      id: 'sonos-era-300',
+      icon: 'i-speaker',
+      rank: 27,
+      cat: 'desk',
+      brand: 'Sonos',
+      name: '소노스 Era 300 (화이트)',
+      short: '소노스 Era 300',
+      summary: '책상 위 돌비 애트모스 스피커',
+      price: 706500,
+      listPrice: 942000,
+      priceSource: '쿠팡',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['드라이버', '트위터 3 + 우퍼 3'],
+        ['사운드', '돌비 애트모스'],
+        ['연결', 'Wi-Fi 6, AirPlay 2, 블루투스 5.0'],
+        ['보정', 'Trueplay 튜닝'],
+        ['무게', '4.47kg'],
+        ['입력', 'USB-C, 3.5mm']
+      ],
+      reasons: '모니터 옆에 두고 영상·음악을 한 대로 듣습니다. 6개 드라이버가 좌우·상하로 소리를 보내 영상 편집 프리뷰에서 공간감이 살아나고, Trueplay가 방 구조에 맞춰 보정합니다.',
+      checkpoints: [
+        '국내 정품과 해외구매 가격 차이가 큽니다(56만~70만원). AS 조건을 확인하세요.',
+        '블루투스는 후면 버튼으로 전환합니다. PC 상시 연결은 Wi-Fi/AirPlay가 편합니다.',
+        '높이 26cm. 모니터 옆 공간을 확보하세요.',
+        '한 대는 스테레오가 아닙니다. 좌우 분리는 2대가 필요합니다.'
+      ],
+      commissionNote: '70만원, 3% 기준 약 2만 1,200원. 2대 세트로 팔리면 건당 수익이 4만원대가 됩니다.',
+      tags: ['스피커', '소노스', '돌비애트모스', 'AirPlay', '음향'],
+      pair: ['hd-660s2', 'odyssey-oled-g8'],
+      affiliateUrl: q('소노스 Era 300'),
+      searchQuery: '소노스 Era 300'
+    },
+    {
+      id: 'flexispot-e7-pro',
+      icon: 'i-desk',
+      rank: 28,
+      cat: 'desk',
+      brand: 'FlexiSpot',
+      name: '플렉시스팟 E7 Pro 하이엔드 모션데스크 (프레임+상판)',
+      short: '플렉시스팟 E7 Pro',
+      summary: '63.5~128.5cm, 180kg 듀얼모터',
+      price: 659000,
+      listPrice: 959000,
+      priceSource: '한샘몰',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['모터', '듀얼모터'],
+        ['높이', '63.5~128.5cm (프레임 기준)'],
+        ['하중', '동적 180kg'],
+        ['속도', '약 5cm/s'],
+        ['부가', '충돌 감지, 메모리 4개'],
+        ['상판', 'W1200~2200 × D800']
+      ],
+      reasons: '앉았다 서기를 하루 두세 번 오가면 허리 피로가 줄어듭니다. E7 Pro는 상판 폭을 120~220cm까지 고를 수 있고, 180kg 하중이라 모니터 2대와 PC를 올려도 안정적입니다.',
+      checkpoints: [
+        '상판 포함 가격인지 프레임만인지 확인하세요. 한샘몰 659,000원은 상판 포함 구성입니다.',
+        '최저 높이 63.5cm에 상판 두께가 더해집니다. 키 160cm 이하면 발받침이 필요할 수 있습니다.',
+        '배송·조립 조건을 확인하세요. 40kg 이상 화물이라 기사 설치 여부가 중요합니다.',
+        '책상 다리와 콘센트 위치를 확인하세요. 높이를 올릴 때 케이블이 당겨지면 안 됩니다.'
+      ],
+      commissionNote: '66만원, 3% 기준 약 2만원. 모션데스크는 케이블 트레이·모니터암이 함께 팔립니다.',
+      tags: ['모션데스크', '높이조절', '플렉시스팟', '책상', '스탠딩'],
+      pair: ['aeron-b', 'ergotron-hx'],
+      affiliateUrl: q('플렉시스팟 E7 Pro 모션데스크'),
+      searchQuery: '플렉시스팟 E7 Pro 모션데스크'
+    },
+    {
+      id: 'hd-660s2',
+      icon: 'i-headphones',
+      rank: 29,
+      cat: 'desk',
+      brand: 'Sennheiser',
+      name: '젠하이저 HD 660S2 (오픈형 헤드폰)',
+      short: '젠하이저 HD 660S2',
+      summary: '오래 듣는 오픈형 레퍼런스',
+      price: 549000,
+      listPrice: 799000,
+      priceSource: '젠하이저 공식몰',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['형태', '오픈형 오버이어'],
+        ['드라이버', '38mm 다이나믹'],
+        ['임피던스', '300Ω'],
+        ['감도', '104dB'],
+        ['무게', '260g'],
+        ['구성', '4.4mm 밸런스 케이블 포함']
+      ],
+      reasons: '화상회의와 모니터링을 오래 하는 자리입니다. 오픈형이라 귀가 답답하지 않고, 300Ω라 앰프를 물리면 저음이 단단해집니다. 260g으로 가볍습니다.',
+      checkpoints: [
+        '오픈형이라 소리가 새고 주변 소음이 들어옵니다. 조용한 방이 전제입니다.',
+        '300Ω는 온보드 출력으로 부족할 수 있습니다. DAC/앰프 예산을 함께 잡으세요.',
+        '마이크가 없습니다. 통화에는 별도 마이크가 필요합니다.',
+        '정품 보증(2년)과 병행을 구분하세요.'
+      ],
+      commissionNote: '55만원, 3% 기준 약 1만 6,500원. DAC·헤드폰 스탠드가 함께 팔립니다.',
+      tags: ['헤드폰', '젠하이저', '오픈형', '300옴', '음향'],
+      pair: ['sonos-era-300', 'benq-screenbar-halo-2'],
+      affiliateUrl: q('젠하이저 HD 660S2'),
+      searchQuery: '젠하이저 HD 660S2'
+    },
+    {
+      id: 'benq-screenbar-halo-2',
+      icon: 'i-light',
+      rank: 30,
+      cat: 'desk',
+      brand: 'BenQ',
+      name: '벤큐 스크린바 헤일로 2',
+      short: '스크린바 헤일로 2',
+      summary: '모니터 위 조명, 반사 없이 책상만 밝게',
+      price: 279000,
+      listPrice: null,
+      priceSource: '벤큐 공식몰',
+      checkedAt: '2026-12-09',
+      specs: [
+        ['형식', '모니터 조명'],
+        ['광원', '전면·후면 LED'],
+        ['조작', '무선 컨트롤러'],
+        ['기능', '자동 밝기·색온도, 동작 감지'],
+        ['전원', 'USB'],
+        ['길이', '50cm']
+      ],
+      reasons: '스탠드 조명은 화면에 반사되고 그림자가 집니다. 스크린바는 비대칭 광학으로 책상만 비추고 화면 반사가 없습니다. 후면 광이 벽을 밝혀 눈부심을 줄입니다.',
+      checkpoints: [
+        '모니터 두께·베젤을 확인하세요. 클립이 들어가는 두께인지, 곡면이면 별도 브래킷이 필요합니다.',
+        'USB 전원입니다. 모니터 USB 포트 전력이 부족하면 어댑터를 쓰세요.',
+        '자동 밝기가 취향에 맞는지 확인하세요. 수동 고정도 가능합니다.',
+        '국내 AS(벤큐코리아) 정품인지 확인하세요.'
+      ],
+      commissionNote: '28만원, 3% 기준 약 8,400원. 모니터·암과 함께 사는 비율이 높은 마무리 품목입니다.',
+      tags: ['조명', '스크린바', '벤큐', '모니터조명', '데스크셋업'],
+      pair: ['studio-display-2026', 'ergotron-hx'],
+      affiliateUrl: q('벤큐 스크린바 헤일로 2'),
+      searchQuery: '벤큐 스크린바 헤일로 2'
+    }
+  ];
+})();
