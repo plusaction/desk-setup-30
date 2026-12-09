@@ -654,6 +654,18 @@
         hideModal();
       }
     });
+
+    // 같은 문서 안의 해시 링크로 들어올 때도 상세·가이드를 엽니다 (정적 목록, 외부에서 온 #p= 링크).
+    window.addEventListener('hashchange', function () {
+      var h = location.hash;
+      if (h.indexOf('#p=') === 0) {
+        var pid = decodeURIComponent(h.slice(3));
+        if (byId[pid] && currentView !== 'p') openProduct(pid, false);
+      } else if (h.indexOf('#g=') === 0) {
+        var gid = decodeURIComponent(h.slice(3));
+        if (GUIDES.some(function (g) { return g.id === gid; }) && currentView !== 'g') openGuide(gid, false);
+      }
+    });
   }
 
   /* ── 가이드 카드 렌더 ───────────────────────────────── */
