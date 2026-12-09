@@ -123,8 +123,9 @@
     var picked = state.compare.indexOf(p.id) !== -1;
     return '' +
       '<article class="card tone-' + p.cat + '" data-card="' + p.id + '">' +
-        '<div class="card-visual">' +
+        '<div class="card-visual' + (p.image ? ' has-img' : '') + '">' +
           '<span class="rank">#' + (p.rank < 10 ? '0' : '') + p.rank + '</span>' +
+          (p.image ? '<img class="card-img" src="' + esc(p.image) + '" alt="' + esc(p.short) + '" loading="lazy" decoding="async" width="492" height="492" onerror="this.parentNode.classList.remove(\'has-img\');this.remove();">' : '') +
           '<svg class="card-icon" aria-hidden="true"><use href="#' + (p.icon || p._cat.icon) + '"/></svg>' +
         '</div>' +
         '<div class="card-body">' +
@@ -340,6 +341,7 @@
         '<i><svg class="ic" aria-hidden="true"><use href="#' + (p.icon || p._cat.icon) + '"/></svg></i>' +
         esc(p._cat.name) + ' · ' + esc(p.brand) +
       '</div>' +
+      (p.image ? '<div class="pm-hero"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" onerror="this.parentNode.remove();"></div>' : '') +
       '<h3 class="pm-title" id="modalTitle">' + esc(p.name) + '</h3>' +
       '<p class="pm-summary">' + esc(p.summary) + '</p>' +
 
@@ -413,6 +415,7 @@
     }
     var head = '<thead><tr><th class="cmp-row-h" scope="col">항목</th>' + list.map(function (p) {
       return '<th scope="col"><div class="cmp-th tone-' + p.cat + '">' +
+        (p.image ? '<img class="cmp-img" src="' + esc(p.image) + '" alt="' + esc(p.short) + '" loading="lazy" decoding="async" onerror="this.remove();">' : '') +
         '<span class="k">' + esc(p._cat.name) + '</span>' +
         '<span class="n">' + esc(p.short) + '</span>' +
         '<button type="button" data-cmp-remove="' + p.id + '">빼기</button>' +

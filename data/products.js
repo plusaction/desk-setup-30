@@ -1,7 +1,7 @@
 /* 데스크셋업 30 — 상품 데이터
  * 가격 확인일: 2026-12-09 (쿠팡·제조사 공식몰·가격비교 사이트)
- * affiliateUrl 은 지금은 쿠팡 검색 URL입니다. 광호님의 쿠팡 파트너스
- * 단축 URL(link.coupang.com/...)로 이 필드만 일괄 교체하면 됩니다.
+ * affiliateUrl 은 쿠팡 파트너스 수익 링크(link.coupang.com/a/..., ID AF8029035)이고,
+ * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  */
 (function () {
   'use strict';
@@ -51,7 +51,8 @@
       commissionNote: '397만원 단품으로 3% 기준 약 11만 9천원. 노트북은 모니터·도크·SSD로 이어지는 세트 구매가 많아 실질 수익이 더 큽니다.',
       tags: ['맥북', 'M6', '영상편집', '로컬AI', '32GB', 'macOS'],
       pair: ['macbook-air-15-m5', 'studio-display-2026'],
-      affiliateUrl: q('Apple 맥북 프로 14 M6 32GB 1TB'),
+      image: 'images/macbook-pro-14-m6.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYLpsd5Wv',
       searchQuery: 'Apple 맥북 프로 14 M6 32GB 1TB'
     },
     {
@@ -85,7 +86,8 @@
       commissionNote: '450만원으로 이 사이트 최고가 품목. 3% 기준 약 13만 5천원이고, 고성능 노트북은 모니터·도크가 함께 팔립니다.',
       tags: ['게이밍노트북', 'RTX5070', 'CUDA', '3D', 'OLED'],
       pair: ['dell-u3225qe', 'caldigit-ts5'],
-      affiliateUrl: q('ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB'),
+      image: 'images/rog-zephyrus-g14.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYNrnGETY',
       searchQuery: 'ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB'
     },
     {
@@ -119,7 +121,8 @@
       commissionNote: '265만원, 3% 기준 약 7만 9천원. 펜·케이스·모니터가 함께 팔리는 구성입니다.',
       tags: ['갤럭시북', '2in1', '터치', '삼성', '윈도우'],
       pair: ['benq-pd3225u', 'mx-creative-console'],
-      affiliateUrl: q('삼성 갤럭시북5 프로 360 NT960QHA-K51A'),
+      image: 'images/galaxy-book5-pro-360.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYOSwWs7o',
       searchQuery: '삼성 갤럭시북5 프로 360 NT960QHA-K51A'
     },
     {
@@ -153,7 +156,8 @@
       commissionNote: '229만원, 3% 기준 약 6만 8,700원. 허브·SSD·모니터로 이어지는 세트 구매의 시작점입니다.',
       tags: ['맥북에어', 'M5', '15인치', '휴대', 'macOS'],
       pair: ['caldigit-ts4', 'studio-display-2026'],
-      affiliateUrl: q('Apple 맥북 에어 15 M5 16GB 512GB'),
+      image: 'images/macbook-air-15-m5.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYQeEhZkG',
       searchQuery: 'Apple 맥북 에어 15 M5 16GB 512GB'
     },
     {
@@ -187,7 +191,8 @@
       commissionNote: '152만원, 3% 기준 약 4만 5,600원. 모니터·독·SSD를 한 번에 담는 구성이 많아 세트 수익이 큽니다.',
       tags: ['맥미니', 'M4', '미니PC', '데스크톱', 'macOS'],
       pair: ['studio-display-2026', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('Apple 맥미니 M4 16GB 512GB'),
+      image: 'images/mac-mini-m4.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYRaeSZxc',
       searchQuery: 'Apple 맥미니 M4 16GB 512GB'
     },
     {
@@ -221,7 +226,8 @@
       commissionNote: '161만원, 3% 기준 약 4만 8,300원. 윈도우·오피스·마우스가 함께 팔리는 사무용 구성입니다.',
       tags: ['그램', 'LG', '16인치', '사무용', '경량'],
       pair: ['ugreen-revodok-max-213', 'benq-pd3225u'],
-      affiliateUrl: q('LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK'),
+      image: 'images/lg-gram-16-2026.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYScTrtpk',
       searchQuery: 'LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK'
     },
 
@@ -257,7 +263,8 @@
       commissionNote: '300만원, 3% 기준 약 9만원. 맥 사용자의 단일 최대 지출 품목이라 건당 수익이 큽니다.',
       tags: ['스튜디오디스플레이', '5K', '맥', '나노텍스처', '27인치'],
       pair: ['mac-mini-m4', 'caldigit-ts5'],
-      affiliateUrl: q('Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드'),
+      image: 'images/studio-display-2026.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYTbLDE96',
       searchQuery: 'Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드'
     },
     {
@@ -291,7 +298,8 @@
       commissionNote: '199만원, 3% 기준 약 5만 9,700원. 모니터암·케이블·조명이 함께 붙는 카테고리입니다.',
       tags: ['OLED', '4K', '240Hz', '게이밍모니터', 'LG'],
       pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('LG 울트라기어 32GS95UE'),
+      image: 'images/lg-32gs95ue.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYVfFUW8z',
       searchQuery: 'LG 울트라기어 32GS95UE'
     },
     {
@@ -325,7 +333,8 @@
       commissionNote: '130만원, 3% 기준 약 3만 9,000원. 도킹스테이션을 따로 사지 않아도 되어 세트 구성이 단순해집니다.',
       tags: ['델', '4K', '120Hz', '썬더볼트', 'IPS Black'],
       pair: ['caldigit-ts4', 'ergotron-hx'],
-      affiliateUrl: q('델 울트라샤프 U3225QE'),
+      image: 'images/dell-u3225qe.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYWdQFu7E',
       searchQuery: '델 울트라샤프 U3225QE'
     },
     {
@@ -359,7 +368,8 @@
       commissionNote: '169만원, 3% 기준 약 5만 700원. 모니터암·캘리브레이터가 세트로 붙습니다.',
       tags: ['벤큐', '디자이너', '4K', 'KVM', '썬더볼트3'],
       pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('벤큐 PD3225U'),
+      image: 'images/benq-pd3225u.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYXjj06Hk',
       searchQuery: '벤큐 PD3225U'
     },
     {
@@ -393,7 +403,8 @@
       commissionNote: '약 135만원, 3% 기준 약 4만 600원. 고중량 모니터암·케이블이 함께 팔립니다.',
       tags: ['울트라와이드', 'OLED', '삼성', '34인치', '175Hz'],
       pair: ['ergotron-hx', 'sonos-era-300'],
-      affiliateUrl: q('삼성 오디세이 OLED G8 LS34DG852'),
+      image: 'images/odyssey-oled-g8.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYYoiG1me',
       searchQuery: '삼성 오디세이 OLED G8 LS34DG852'
     },
     {
@@ -426,7 +437,8 @@
       commissionNote: '39만원, 3% 기준 약 1만 1,800원. 모니터와 함께 사는 비율이 높아 세트 건당 수익이 커집니다.',
       tags: ['모니터암', '어고트론', '고중량', '데스크셋업'],
       pair: ['lg-32gs95ue', 'odyssey-oled-g8'],
-      affiliateUrl: q('어고트론 HX 45-475-216'),
+      image: 'images/ergotron-hx.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkYZtyve8W',
       searchQuery: '어고트론 HX 45-475-216'
     },
 
@@ -462,7 +474,8 @@
       commissionNote: '70만원, 3% 기준 약 2만 1,000원. 도크는 모니터·SSD·케이블을 연쇄 구매시키는 허브 상품입니다.',
       tags: ['도킹스테이션', '썬더볼트5', '칼디짓', '140W', '맥'],
       pair: ['studio-display-2026', 'samsung-t9-4tb'],
-      affiliateUrl: q('칼디짓 TS5 썬더볼트5 도킹스테이션'),
+      image: 'images/caldigit-ts5.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY0rgiVIi',
       searchQuery: '칼디짓 TS5 썬더볼트5 도킹스테이션'
     },
     {
@@ -496,7 +509,8 @@
       commissionNote: '60만원, 3% 기준 약 1만 8,000원. 도크 하나로 주변기기 3~4개가 함께 팔립니다.',
       tags: ['도킹스테이션', '썬더볼트4', '칼디짓', '18포트'],
       pair: ['dell-u3225qe', 'samsung-t9-4tb'],
-      affiliateUrl: q('칼디짓 TS4 썬더볼트4 도킹스테이션'),
+      image: 'images/caldigit-ts4.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY1Cfoy1Q',
       searchQuery: '칼디짓 TS4 썬더볼트4 도킹스테이션'
     },
     {
@@ -530,7 +544,8 @@
       commissionNote: '42만원, 3% 기준 약 1만 2,600원. 가성비 도크라 전환은 좋지만 단가가 낮은 편입니다.',
       tags: ['허브', '도킹스테이션', '유그린', '2.5G', '90W'],
       pair: ['lg-gram-16-2026', 'samsung-t9-4tb'],
-      affiliateUrl: q('유그린 Revodok Max 213 썬더볼트4'),
+      image: 'images/ugreen-revodok-max-213.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY19AHWmG',
       searchQuery: '유그린 Revodok Max 213 썬더볼트4'
     },
     {
@@ -564,7 +579,8 @@
       commissionNote: '130만원, 3% 기준 약 3만 8,900원. 하드디스크 4개가 함께 팔려 실제 수익은 훨씬 큽니다.',
       tags: ['NAS', '시놀로지', '백업', '2.5GbE', '저장장치'],
       pair: ['samsung-9100-pro-4tb', 'samsung-t9-4tb'],
-      affiliateUrl: q('시놀로지 DS925+ 4베이 NAS'),
+      image: 'images/synology-ds925plus.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY3gb6N6y',
       searchQuery: '시놀로지 DS925+ 4베이 NAS'
     },
     {
@@ -598,7 +614,8 @@
       commissionNote: '147만원, 3% 기준 약 4만 4,100원. SSD 단품으로 이 정도 수익이 나오는 고단가 품목입니다.',
       tags: ['외장SSD', '삼성', '4TB', 'USB3.2', '영상'],
       pair: ['samsung-9100-pro-4tb', 'caldigit-ts5'],
-      affiliateUrl: q('삼성 포터블 SSD T9 4TB MU-PG4T0B'),
+      image: 'images/samsung-t9-4tb.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY4k72jLN',
       searchQuery: '삼성 포터블 SSD T9 4TB MU-PG4T0B'
     },
     {
@@ -632,7 +649,8 @@
       commissionNote: '190만원, 3% 기준 약 5만 7,200원. 저장장치 단품으로 건당 수익이 큰 드문 품목입니다.',
       tags: ['NVMe', 'SSD', 'PCIe5', '삼성', '4TB'],
       pair: ['mac-mini-m4', 'synology-ds925plus'],
-      affiliateUrl: q('삼성 9100 PRO 4TB MZ-VAP4T0BW'),
+      image: 'images/samsung-9100-pro-4tb.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY5hZEsvc',
       searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW'
     },
 
@@ -668,7 +686,8 @@
       commissionNote: '42만원, 3% 기준 약 1만 2,600원. 키캡·스위치·손목받침이 함께 팔립니다.',
       tags: ['기계식키보드', 'ASUS', 'ROG', '75%', '무선'],
       pair: ['gpro-superlight-2-dex', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('ASUS ROG 아조스 화이트 NX Snow'),
+      image: 'images/rog-azoth.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY6hrkvv2',
       searchQuery: 'ASUS ROG 아조스 화이트 NX Snow'
     },
     {
@@ -702,7 +721,8 @@
       commissionNote: '35만원, 3% 기준 약 1만 500원. 게이밍 키보드는 마우스·패드 동반 구매가 많습니다.',
       tags: ['기계식키보드', '레이저', '풀배열', '매크로', '게이밍'],
       pair: ['gpro-superlight-2-dex', 'rog-azoth'],
-      affiliateUrl: q('레이저 블랙위도우 V4 프로 한글'),
+      image: 'images/blackwidow-v4-pro.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY7ib1r8m',
       searchQuery: '레이저 블랙위도우 V4 프로 한글'
     },
     {
@@ -736,7 +756,8 @@
       commissionNote: '27만원, 3% 기준 약 8,100원. 키캡·스위치·윤활 세트가 함께 팔리는 커스텀 카테고리입니다.',
       tags: ['키크론', '앨리스', '기계식키보드', 'QMK', '알루미늄'],
       pair: ['gpro-superlight-2-dex', 'mx-creative-console'],
-      affiliateUrl: q('키크론 Q13 Pro Max'),
+      image: 'images/keychron-q13-pro-max.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY8NfSV6O',
       searchQuery: '키크론 Q13 Pro Max'
     },
     {
@@ -769,7 +790,8 @@
       commissionNote: '32만원, 3% 기준 약 9,600원. 크리에이터 책상에서 스트림덱·암·조명이 연쇄로 붙습니다.',
       tags: ['매크로패드', '로지텍', '크리에이터', '포토샵', '프리미어'],
       pair: ['studio-display-2026', 'keychron-q13-pro-max'],
-      affiliateUrl: q('로지텍 MX Creative Console'),
+      image: 'images/mx-creative-console.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkY9T5laDI',
       searchQuery: '로지텍 MX Creative Console'
     },
     {
@@ -803,7 +825,8 @@
       commissionNote: '25만원, 3% 기준 약 7,500원. 맥미니·스튜디오 구매 시 함께 담기는 비율이 높습니다.',
       tags: ['매직키보드', '애플', 'TouchID', '맥', '숫자패드'],
       pair: ['mac-mini-m4', 'studio-display-2026'],
-      affiliateUrl: q('Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A'),
+      image: 'images/magic-keyboard-touch-id.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZaQcysLI',
       searchQuery: 'Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A'
     },
     {
@@ -837,7 +860,8 @@
       commissionNote: '22만원, 3% 기준 약 6,600원. 마우스패드·허브가 함께 팔리지만 단가는 낮은 편입니다.',
       tags: ['마우스', '로지텍', '무선', '60g', '게이밍'],
       pair: ['rog-azoth', 'mx-creative-console'],
-      affiliateUrl: q('로지텍 G PRO X SUPERLIGHT 2 DEX'),
+      image: 'images/gpro-superlight-2-dex.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZbN8lRam',
       searchQuery: '로지텍 G PRO X SUPERLIGHT 2 DEX'
     },
 
@@ -873,7 +897,8 @@
       commissionNote: '258만원, 3% 기준 약 7만 7,500원. 의자 하나로 월 최대 수익권에 들어가는 품목입니다.',
       tags: ['의자', '허먼밀러', '에어론', '메쉬', '인체공학'],
       pair: ['flexispot-e7-pro', 'ergotron-hx'],
-      affiliateUrl: q('허먼밀러 뉴 에어론 체어 B 사이즈'),
+      image: 'images/aeron-b.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZcmrorcG',
       searchQuery: '허먼밀러 뉴 에어론 체어 B 사이즈'
     },
     {
@@ -907,7 +932,8 @@
       commissionNote: '176만원, 3% 기준 약 5만 2,700원. 의자+데스크매트+모니터암 세트 전환이 잘 됩니다.',
       tags: ['의자', '스틸케이스', '립', '인체공학', '패브릭'],
       pair: ['flexispot-e7-pro', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('스틸케이스 립 V2 Leap V2'),
+      image: 'images/steelcase-leap-v2.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZcPNfBoi',
       searchQuery: '스틸케이스 립 V2 Leap V2'
     },
     {
@@ -941,7 +967,8 @@
       commissionNote: '70만원, 3% 기준 약 2만 1,200원. 2대 세트로 팔리면 건당 수익이 4만원대가 됩니다.',
       tags: ['스피커', '소노스', '돌비애트모스', 'AirPlay', '음향'],
       pair: ['hd-660s2', 'odyssey-oled-g8'],
-      affiliateUrl: q('소노스 Era 300'),
+      image: 'images/sonos-era-300.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZdTrCDls',
       searchQuery: '소노스 Era 300'
     },
     {
@@ -975,7 +1002,8 @@
       commissionNote: '66만원, 3% 기준 약 2만원. 모션데스크는 케이블 트레이·모니터암이 함께 팔립니다.',
       tags: ['모션데스크', '높이조절', '플렉시스팟', '책상', '스탠딩'],
       pair: ['aeron-b', 'ergotron-hx'],
-      affiliateUrl: q('플렉시스팟 E7 Pro 모션데스크'),
+      image: 'images/flexispot-e7-pro.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZeW73Eu4',
       searchQuery: '플렉시스팟 E7 Pro 모션데스크'
     },
     {
@@ -1009,7 +1037,8 @@
       commissionNote: '55만원, 3% 기준 약 1만 6,500원. DAC·헤드폰 스탠드가 함께 팔립니다.',
       tags: ['헤드폰', '젠하이저', '오픈형', '300옴', '음향'],
       pair: ['sonos-era-300', 'benq-screenbar-halo-2'],
-      affiliateUrl: q('젠하이저 HD 660S2'),
+      image: 'images/hd-660s2.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZfYb7keO',
       searchQuery: '젠하이저 HD 660S2'
     },
     {
@@ -1043,7 +1072,8 @@
       commissionNote: '28만원, 3% 기준 약 8,400원. 모니터·암과 함께 사는 비율이 높은 마무리 품목입니다.',
       tags: ['조명', '스크린바', '벤큐', '모니터조명', '데스크셋업'],
       pair: ['studio-display-2026', 'ergotron-hx'],
-      affiliateUrl: q('벤큐 스크린바 헤일로 2'),
+      image: 'images/benq-screenbar-halo-2.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jkZgZMqCqW',
       searchQuery: '벤큐 스크린바 헤일로 2'
     }
   ];
