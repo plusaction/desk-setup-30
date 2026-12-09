@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plusaction.github.io/desk-setup-30/sitemap.xml
