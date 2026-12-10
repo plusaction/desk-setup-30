@@ -1,5 +1,5 @@
 /* 데스크셋업 30 — 상품 데이터
- * 가격 확인일: 2026-12-10 (쿠팡·제조사 공식몰·가격비교 사이트)
+ * 가격 확인일: 2026-12-11 (쿠팡·제조사 공식몰·가격비교 사이트)
  * affiliateUrl 은 쿠팡 파트너스 수익 링크(link.coupang.com/a/..., ID AF8029035)이고,
  * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  */
@@ -32,7 +32,7 @@
       price: 3970000,
       listPrice: null,
       priceSource: 'Apple 공식 스토어',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['칩', 'M6 12코어 CPU · 12코어 GPU'],
         ['메모리', '32GB 통합 메모리'],
@@ -67,7 +67,7 @@
       price: 4500000,
       listPrice: null,
       priceSource: '다나와 최저가(구성변경)',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['CPU', 'AMD 라이젠AI 9 HX 370 (12코어)'],
         ['GPU', 'RTX 5070 8GB (TGP 90W)'],
@@ -102,7 +102,7 @@
       price: 2649000,
       listPrice: null,
       priceSource: '삼성전자 공식 판매점',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
         ['메모리', '16GB LPDDR5x'],
@@ -134,10 +134,10 @@
       name: '맥북 에어 15 M5 (10코어 CPU·GPU, 16GB, 512GB)',
       short: '맥북 에어 15 M5',
       summary: '들고 다니는 15인치, 팬 없이 조용한 작업',
-      price: 2290800,
+      price: 2191840,
       listPrice: 2490000,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['칩', 'M5 10코어 CPU · 10코어 GPU'],
         ['메모리', '16GB'],
@@ -153,7 +153,7 @@
         '단자가 썬더볼트 2개뿐입니다. 허브·독 비용을 총비용에 넣어 계산하세요.',
         '쿠팡은 색상·재고별 가격 차이가 큽니다. 실버·스타라이트를 같이 비교하세요.'
       ],
-      commissionNote: '229만원, 3% 기준 약 6만 8,700원. 허브·SSD·모니터로 이어지는 세트 구매의 시작점입니다.',
+      commissionNote: '219만원, 3% 기준 약 6만 5,750원. 허브·SSD·모니터로 이어지는 세트 구매의 시작점입니다.',
       tags: ['맥북에어', 'M5', '15인치', '휴대', 'macOS'],
       pair: ['caldigit-ts4', 'studio-display-2026'],
       image: 'images/macbook-air-15-m5.jpg',
@@ -172,7 +172,7 @@
       price: 1521000,
       listPrice: 1679000,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['칩', 'M4 10코어 CPU · 10코어 GPU'],
         ['메모리', '16GB'],
@@ -204,10 +204,10 @@
       name: 'LG전자 2026 그램 16 (코어 울트라5, 16GB, 256GB, Free DOS)',
       short: 'LG 그램 16 2026',
       summary: '1.2kg대 16인치 사무용',
-      price: 1496000,
+      price: 1611000,
       listPrice: 1850000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
         ['메모리', '16GB'],
@@ -244,7 +244,7 @@
       price: 2999000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['화면', '27인치 5120×2880 (5K)'],
         ['밝기', '600니트'],
@@ -279,7 +279,7 @@
       price: 1990000,
       listPrice: 2210000,
       priceSource: 'LG전자 공식몰(혜택가)',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['화면', '32인치 3840×2160 OLED'],
         ['주사율', '240Hz (FHD 480Hz 듀얼모드)'],
@@ -314,7 +314,7 @@
       price: 1299000,
       listPrice: 1495000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['화면', '31.5인치 3840×2160 IPS Black'],
         ['주사율', '120Hz'],
@@ -349,7 +349,7 @@
       price: 1690000,
       listPrice: 1990000,
       priceSource: '벤큐 공식 판매점',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['화면', '32인치 3840×2160 IPS Black'],
         ['색역', 'DCI-P3 98%, sRGB 99%'],
@@ -384,7 +384,7 @@
       price: 1352489,
       listPrice: 1600000,
       priceSource: '에누리 최저가',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['화면', '34인치 3440×1440 OLED'],
         ['주사율', '175Hz'],
@@ -419,7 +419,7 @@
       price: 394000,
       listPrice: 552000,
       priceSource: '오늘의집',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['지원', '최대 49인치, 9.1~19.1kg'],
         ['클램프', '상판 두께 1~6.6cm'],
@@ -455,7 +455,7 @@
       price: 699000,
       listPrice: 729000,
       priceSource: 'SSG',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['포트', '15개'],
         ['썬더볼트', 'TB5 4개 (80Gbps, 부스트 120Gbps)'],
@@ -490,7 +490,7 @@
       price: 599000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['포트', '18개'],
         ['썬더볼트', 'TB4 3개 (40Gbps)'],
@@ -525,7 +525,7 @@
       price: 419986,
       listPrice: null,
       priceSource: '유그린 공식몰',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['포트', '13개'],
         ['썬더볼트', 'TB4 40Gbps'],
@@ -560,7 +560,7 @@
       price: 1298000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['베이', '4베이 (DX525로 9베이 확장)'],
         ['CPU', 'AMD 라이젠 V1500B 4코어 8스레드'],
@@ -595,7 +595,7 @@
       price: 1471500,
       listPrice: 1635000,
       priceSource: '컴퓨존(혜택가)',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['용량', '4TB'],
         ['인터페이스', 'USB 3.2 Gen2x2 (20Gbps)'],
@@ -630,7 +630,7 @@
       price: 1905600,
       listPrice: 1985000,
       priceSource: 'SSG(정품)',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['인터페이스', 'PCIe 5.0 x4'],
         ['용량', '4TB TLC'],
@@ -667,7 +667,7 @@
       price: 419000,
       listPrice: null,
       priceSource: '에누리 최저가',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['배열', '83키 75%'],
         ['스위치', 'ROG NX Snow 리니어 40g'],
@@ -702,7 +702,7 @@
       price: 349000,
       listPrice: null,
       priceSource: '레이저코리아 공식 판매점',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['배열', '풀배열 109키'],
         ['스위치', 'Razer 그린(클릭)·옐로우(리니어)'],
@@ -737,7 +737,7 @@
       price: 269000,
       listPrice: 325000,
       priceSource: '키크론 공식몰',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['배열', '앨리스(Alice) 배열'],
         ['바디', '알루미늄'],
@@ -772,7 +772,7 @@
       price: 318400,
       listPrice: null,
       priceSource: 'G마켓',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['조작', 'LCD 버튼 9개 + 다이얼'],
         ['연결', '유선 USB-C'],
@@ -806,7 +806,7 @@
       price: 249000,
       listPrice: null,
       priceSource: 'Apple 공식 스토어',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['배열', '110키 풀배열'],
         ['생체인증', 'Touch ID'],
@@ -841,7 +841,7 @@
       price: 219000,
       listPrice: null,
       priceSource: '로지텍 공식 판매점',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['무게', '60g'],
         ['센서', 'HERO 2, 44,000DPI'],
@@ -878,7 +878,7 @@
       price: 2584000,
       listPrice: null,
       priceSource: '현대백화점·공식딜러',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['등판', '8Z 펠리클 메쉬'],
         ['요추', 'PostureFit SL'],
@@ -913,7 +913,7 @@
       price: 1755000,
       listPrice: null,
       priceSource: '프론티어코리아(공식딜러)',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['등판', 'LiveBack'],
         ['좌판', '시트 슬라이드(깊이 조절)'],
@@ -948,7 +948,7 @@
       price: 706500,
       listPrice: 942000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['드라이버', '트위터 3 + 우퍼 3'],
         ['사운드', '돌비 애트모스'],
@@ -983,7 +983,7 @@
       price: 659000,
       listPrice: 959000,
       priceSource: '한샘몰',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['모터', '듀얼모터'],
         ['높이', '63.5~128.5cm (프레임 기준)'],
@@ -1018,7 +1018,7 @@
       price: 549000,
       listPrice: 799000,
       priceSource: '젠하이저 공식몰',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['형태', '오픈형 오버이어'],
         ['드라이버', '38mm 다이나믹'],
@@ -1053,7 +1053,7 @@
       price: 279000,
       listPrice: null,
       priceSource: '벤큐 공식몰',
-      checkedAt: '2026-12-10',
+      checkedAt: '2026-12-11',
       specs: [
         ['형식', '모니터 조명'],
         ['광원', '전면·후면 LED'],
