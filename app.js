@@ -74,6 +74,10 @@
     if (!p.listPrice || p.listPrice <= p.price) return 0;
     return Math.round((1 - p.price / p.listPrice) * 100);
   }
+  /* GA4 coupang_click 이벤트가 읽는 값들 (analytics.js) */
+  function itemAttrs(p) {
+    return 'data-item-id="' + esc(p.id) + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(p._cat.name) + '"';
+  }
   function catName(id) {
     var c = CATS.filter(function (x) { return x.id === id; })[0];
     return c ? c.name : id;
@@ -137,7 +141,7 @@
             (p.listPrice ? '<span class="was"><s>' + won(p.listPrice) + '</s><span class="off">' + off + '%</span></span>' : '') +
           '</div>' +
           '<div class="card-acts">' +
-            '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
+            '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
             '<button type="button" class="btn-cmp" data-cmp="' + p.id + '" aria-pressed="' + (picked ? 'true' : 'false') + '" aria-label="' + esc(p.short) + ' 비교함에 담기"><span>' + (picked ? '담김' : '비교') + '</span></button>' +
           '</div>' +
         '</div>' +
@@ -378,7 +382,7 @@
       '</button>' +
 
       '<div class="pm-cta">' +
-        '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
+        '<a class="btn-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
         '<button type="button" class="btn-cmp2" data-cmp="' + p.id + '" aria-pressed="' + (picked ? 'true' : 'false') + '" aria-label="비교함에 담기">' +
           '<svg class="ic" aria-hidden="true"><use href="#i-compare"/></svg>' +
         '</button>' +
@@ -449,7 +453,7 @@
     }).join('') + '</tr>';
 
     rows += '<tr><th class="cmp-row-h" scope="row">구매</th>' + list.map(function (p) {
-      return '<td><a class="cmp-buy" href="' + esc(p.affiliateUrl) + '" target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></td>';
+      return '<td><a class="cmp-buy" href="' + esc(p.affiliateUrl) + '" ' + itemAttrs(p) + ' target="_blank" rel="noopener noreferrer">쿠팡에서 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></td>';
     }).join('') + '</tr>';
 
     return '<div class="cmp-head"><h3 id="modalTitle">나란히 비교</h3>' +
