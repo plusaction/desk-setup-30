@@ -1,4 +1,4 @@
-# robots.txt — 데스크셋업 30 (https://plusaction.github.io/desk-setup-30/)
+# robots.txt — 데스크셋업 50선 (https://plusaction.github.io/desk-setup-30/)
 # 검색엔진과 AI 검색·에이전트 봇 모두 허용합니다.
 # AI 에이전트용 사이트 요약: https://plusaction.github.io/desk-setup-30/llms.txt
 
