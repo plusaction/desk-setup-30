@@ -89,7 +89,7 @@ URL: https://plusaction.github.io/desk-setup-30/guides/lg-gram-16-vs-galaxy-book
 - LG 울트라기어 32GS95UE (32인치 4K OLED 240Hz) — 1,990,000원 (정가 2,210,000원)
 - Dell 울트라샤프 U3225QE (32인치 4K 120Hz, 썬더볼트 허브) — 1,299,000원 (정가 1,495,000원)
 - 벤큐 PD3225U (32인치 4K, 썬더볼트3, 무결점) — 1,690,000원 (정가 1,990,000원)
-- 삼성 오디세이 OLED G8 LS34DG852 (34인치 울트라와이드 175Hz) — 1,352,489원 (정가 1,600,000원)
+- MSI PRO MAX 341QPXW14G QD-OLED (34인치 울트라와이드 144Hz, 화이트) — 1,299,000원 (정가 1,389,000원) — USB-C 98W·KVM
 - 어고트론 HX 싱글 모니터암 45-475-216 — 394,000원 (정가 552,000원) — 최대 19.1kg
 
 ### 독·허브·SSD (6)
@@ -102,7 +102,7 @@ URL: https://plusaction.github.io/desk-setup-30/guides/lg-gram-16-vs-galaxy-book
 
 ### 키보드·마우스 (6)
 - ASUS ROG 아조스 화이트 (NX Snow, PBT, 무선) — 419,000원
-- 레이저 블랙위도우 V4 프로 (한글, 유선) — 349,000원
+- 레이저 블랙위도우 V4 프로 (한글 각인, 리니어, 유선) — 349,000원
 - 키크론 Q13 Pro Max (앨리스 배열, 알루미늄 무선) — 269,000원 (정가 325,000원)
 - 로지텍 MX Creative Console (키패드+다이얼) — 318,400원
 - Apple 매직 키보드 (Touch ID·숫자 키패드, 한국어, USB-C) — 249,000원
