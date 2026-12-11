@@ -733,3 +733,15 @@
     init();
   }
 })();
+
+/* 상단 '상황별 추천 3개' 카드 → 해당 상품 상세(모달)로 이동 */
+(function () {
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('.pick3 [data-open], .pick3 [data-detail]') : null;
+    if (!el) return;
+    var id = el.getAttribute('data-open') || el.getAttribute('data-detail');
+    if (!id) return;
+    e.preventDefault();
+    location.hash = '#p=' + encodeURIComponent(id);
+  }, true);
+})();
