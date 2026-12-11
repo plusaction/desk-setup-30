@@ -760,6 +760,7 @@ s { text-decoration-thickness: 1px; }
 }
 
 
+
 /* @front-css — 첫 화면 재설계(안내·한눈에 비교·질문형 가이드) 2026-12-11 */
 .brief{padding:10px 0 4px}
 .brief-in{display:flex;flex-direction:column;gap:6px}
@@ -826,15 +827,22 @@ s { text-decoration-thickness: 1px; }
 
 @media (max-width:760px){
   .dec-grid{grid-template-columns:1fr}
-  .brief-who{font-size:14.5px}
+  .brief{padding:6px 0 0}
+  .brief-who{font-size:14px;line-height:1.38}
+  .brief-what{font-size:12.5px;line-height:1.45}
+  .trust-line{font-size:11px;line-height:1.45}
+  .glance{padding:10px 0 2px}
+  .glance-head{margin-bottom:6px}
+  .glance-head h2{font-size:15px}
+  .decisions{padding:12px 0 4px}
   .glance-table,.glance-table tbody,.glance-table tr,.glance-table th,.glance-table td{display:block;width:100%}
   .glance-table thead{display:none}
   .glance-table tbody tr{display:grid;grid-template-columns:1fr auto;grid-template-areas:"name go" "who go" "price go";
-    gap:1px 8px;padding:9px 2px;border-bottom:1px solid var(--line)}
+    gap:0 8px;padding:7px 2px;border-bottom:1px solid var(--line)}
   .glance-table tbody th{grid-area:name;padding:0;border:0}
   .glance-table td{border:0;padding:0}
-  .glance-table td:nth-child(2){grid-area:who;font-size:11.5px}
-  .glance-table td:nth-child(3){grid-area:price;font-size:12px}
+  .glance-table td:nth-child(2){grid-area:who;font-size:11px;line-height:1.4}
+  .glance-table td:nth-child(3){grid-area:price;font-size:11.5px;line-height:1.4}
   .glance-table td:nth-child(4){grid-area:go;align-self:center}
   .glance-table tbody tr:last-child{border-bottom:0}
   .g-name{display:inline;font-size:13px}
