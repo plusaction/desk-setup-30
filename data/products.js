@@ -53,7 +53,9 @@
       pair: ['macbook-air-15-m5', 'studio-display-2026'],
       image: 'images/macbook-pro-14-m6.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYLpsd5Wv',
-      searchQuery: 'Apple 맥북 프로 14 M6 32GB 1TB'
+      searchQuery: 'Apple 맥북 프로 14 M6 32GB 1TB',
+      drawback: '무게 1.55kg에 14인치라 매일 들고 다니면 15인치 에어(1.51kg)보다 가방이 무겁게 느껴집니다.',
+      notFor: 'CUDA·외장 GPU가 필요한 3D·게임 작업이나 200만원대 예산으로 시작하려는 분'
     },
     {
       id: 'rog-zephyrus-g14',
@@ -66,7 +68,7 @@
       summary: '게임·3D·CUDA까지 책상에서 끝내는 14인치',
       price: 4500000,
       listPrice: null,
-      priceSource: '다나와 최저가(구성변경)',
+      priceSource: '다나와 가격비교(구성변경)',
       checkedAt: '2026-12-11',
       specs: [
         ['CPU', 'AMD 라이젠AI 9 HX 370 (12코어)'],
@@ -83,12 +85,14 @@
         'OLED는 번인과 반사가 있습니다. 장시간 문서 작업 위주라면 무광 패널 노트북이 낫습니다.',
         '같은 G14라도 TGP가 90W·115W로 나뉩니다. TGP 표기를 확인하세요.'
       ],
-      commissionNote: '450만원으로 이 사이트 최고가 품목. 3% 기준 약 13만 5천원이고, 고성능 노트북은 모니터·도크가 함께 팔립니다.',
+      commissionNote: '450만원으로 이 사이트에서 가장 비싼 품목. 3% 기준 약 13만 5천원이고, 고성능 노트북은 모니터·도크가 함께 팔립니다.',
       tags: ['게이밍노트북', 'RTX5070', 'CUDA', '3D', 'OLED'],
       pair: ['dell-u3225qe', 'caldigit-ts5'],
       image: 'images/rog-zephyrus-g14.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYNrnGETY',
-      searchQuery: 'ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB'
+      searchQuery: 'ASUS ROG 제피러스 G14 GA403WP RTX5070 32GB 2TB',
+      drawback: 'RTX 5070 8GB VRAM이라 14B 이상 로컬 모델이나 4K 다중 트랙 편집에서는 한계가 옵니다.',
+      notFor: '배터리로 하루 종일 문서 작업을 하는 분, OLED 번인이 신경 쓰이는 분'
     },
     {
       id: 'galaxy-book5-pro-360',
@@ -123,7 +127,9 @@
       pair: ['benq-pd3225u', 'mx-creative-console'],
       image: 'images/galaxy-book5-pro-360.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYOSwWs7o',
-      searchQuery: '삼성 갤럭시북5 프로 360 NT960QHA-K51A'
+      searchQuery: '삼성 갤럭시북5 프로 360 NT960QHA-K51A',
+      drawback: '1.69kg에 360도 힌지라 무릎에 올려 필기할 때 무게 중심이 위로 쏠립니다.',
+      notFor: '고사양 게임·영상 렌더링이 주 목적인 분'
     },
     {
       id: 'macbook-air-15-m5',
@@ -158,7 +164,9 @@
       pair: ['caldigit-ts4', 'studio-display-2026'],
       image: 'images/macbook-air-15-m5.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYQeEhZkG',
-      searchQuery: 'Apple 맥북 에어 15 M5 16GB 512GB'
+      searchQuery: 'Apple 맥북 에어 15 M5 16GB 512GB',
+      drawback: '팬이 없어 30분 넘는 렌더링·빌드에서는 성능이 제한되고, 단자도 썬더볼트 2개뿐입니다.',
+      notFor: '무거운 영상·3D 작업을 한 대로 끝내려는 분'
     },
     {
       id: 'mac-mini-m4',
@@ -193,7 +201,9 @@
       pair: ['studio-display-2026', 'benq-screenbar-halo-2'],
       image: 'images/mac-mini-m4.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYRaeSZxc',
-      searchQuery: 'Apple 맥미니 M4 16GB 512GB'
+      searchQuery: 'Apple 맥미니 M4 16GB 512GB',
+      drawback: '모니터·키보드·마우스가 별도라 총비용이 본체 가격보다 커집니다.',
+      notFor: '이동이 잦은 분, 모니터·입력장치를 새로 사야 하는 분'
     },
     {
       id: 'lg-gram-16-2026',
@@ -228,7 +238,9 @@
       pair: ['ugreen-revodok-max-213', 'benq-pd3225u'],
       image: 'images/lg-gram-16-2026.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYScTrtpk',
-      searchQuery: 'LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK'
+      searchQuery: 'LG전자 2026 그램 16 코어 울트라5 16ZD90S-GX5VK',
+      drawback: 'Free DOS 모델이라 윈도우 라이선스와 설치 시간이 따로 들고, 256GB는 프로그램 몇 개면 부족합니다.',
+      notFor: '포토샵·영상 편집처럼 저장공간을 크게 쓰는 분'
     },
 
     /* ── 모니터·암 ───────────────────────────────────────────── */
@@ -258,14 +270,16 @@
         '나노텍스처는 관리가 까다롭습니다. 전용 천으로만 닦아야 하고 지문이 잘 보입니다.',
         '스탠드 종류(기울기 / 기울기+높이 / VESA)를 주문 때 확정해야 합니다. 나중에 교체할 수 없습니다.',
         '60Hz입니다. 게임·고주사율이 필요하면 다른 모니터를 보세요.',
-        '쿠팡 299만원이지만 하이마트 등에서 240만원대 초반에 판매된 기록이 있습니다. 구매 전 최저가를 비교하세요.'
+        '쿠팡 299만원이지만 하이마트 등에서 240만원대 초반에 판매된 기록이 있습니다. 구매 전 다른 판매처 가격을 비교하세요.'
       ],
       commissionNote: '300만원, 3% 기준 약 9만원. 맥 사용자의 단일 최대 지출 품목이라 건당 수익이 큽니다.',
       tags: ['스튜디오디스플레이', '5K', '맥', '나노텍스처', '27인치'],
       pair: ['mac-mini-m4', 'caldigit-ts5'],
       image: 'images/studio-display-2026.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYTbLDE96',
-      searchQuery: 'Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드'
+      searchQuery: 'Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드',
+      drawback: '60Hz 고정이고 스탠드를 주문할 때 확정해야 하며, 나노텍스처는 전용 천으로만 닦아야 합니다.',
+      notFor: '게임·고주사율이 필요한 분, 윈도우 PC와만 쓰려는 분'
     },
     {
       id: 'lg-32gs95ue',
@@ -292,7 +306,7 @@
       checkpoints: [
         'OLED 번인. 작업 표시줄·고정 창을 오래 두면 잔상 위험이 있어 절전·화면 이동 설정이 필요합니다.',
         '32인치 4K는 140ppi 수준입니다. 맥의 2배 스케일링만큼 텍스트가 선명하지는 않습니다.',
-        '최저가 기록은 130만원대까지 내려갔습니다. 급하지 않다면 가격 추이를 확인하세요.',
+        '최저 기록은 130만원대까지 내려갔습니다. 급하지 않다면 가격 추이를 확인하세요.',
         '스탠드가 책상 뒤로 20cm 이상 나옵니다. 책상 깊이 70cm 이상을 권합니다.'
       ],
       commissionNote: '199만원, 3% 기준 약 5만 9,700원. 모니터암·케이블·조명이 함께 붙는 카테고리입니다.',
@@ -300,7 +314,9 @@
       pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
       image: 'images/lg-32gs95ue.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYVfFUW8z',
-      searchQuery: 'LG 울트라기어 32GS95UE'
+      searchQuery: 'LG 울트라기어 32GS95UE',
+      drawback: 'OLED 번인 위험이 있고, 32인치 4K는 맥의 2배 스케일링만큼 글자가 선명하지 않습니다.',
+      notFor: '하루 8시간 고정 창(작업 표시줄·엑셀)을 띄워 두는 사무용'
     },
     {
       id: 'dell-u3225qe',
@@ -335,7 +351,9 @@
       pair: ['caldigit-ts4', 'ergotron-hx'],
       image: 'images/dell-u3225qe.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYWdQFu7E',
-      searchQuery: '델 울트라샤프 U3225QE'
+      searchQuery: '델 울트라샤프 U3225QE',
+      drawback: '4K 120Hz를 쓰려면 케이블·포트 규격을 맞춰야 하고, 호스트가 썬더볼트4/USB4여야 합니다.',
+      notFor: '240Hz 게이밍이 필요한 분, 모니터 충전 없이 쓰려는 분'
     },
     {
       id: 'benq-pd3225u',
@@ -370,7 +388,9 @@
       pair: ['ergotron-hx', 'benq-screenbar-halo-2'],
       image: 'images/benq-pd3225u.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYXjj06Hk',
-      searchQuery: '벤큐 PD3225U'
+      searchQuery: '벤큐 PD3225U',
+      drawback: '60Hz 패널이고 썬더볼트3 85W는 16인치 맥북 프로 충전에는 부족합니다.',
+      notFor: '게임·영상 프리뷰처럼 주사율이 중요한 작업'
     },
     {
       id: 'odyssey-oled-g8',
@@ -383,7 +403,7 @@
       summary: '한 화면에 창 세 개, 34인치 OLED',
       price: 1352489,
       listPrice: 1600000,
-      priceSource: '에누리 최저가',
+      priceSource: '에누리 가격비교',
       checkedAt: '2026-12-11',
       specs: [
         ['화면', '34인치 3440×1440 OLED'],
@@ -405,7 +425,9 @@
       pair: ['ergotron-hx', 'sonos-era-300'],
       image: 'images/odyssey-oled-g8.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYYoiG1me',
-      searchQuery: '삼성 오디세이 OLED G8 LS34DG852'
+      searchQuery: '삼성 오디세이 OLED G8 LS34DG852',
+      drawback: '3440×1440은 세로가 짧고 1800R 곡률·250니트 밝기가 사무 작업에는 불리합니다.',
+      notFor: '세로로 긴 문서·코딩을 주로 하는 분, 밝은 사무실에서 쓰는 분'
     },
     {
       id: 'ergotron-hx',
@@ -439,7 +461,9 @@
       pair: ['lg-32gs95ue', 'odyssey-oled-g8'],
       image: 'images/ergotron-hx.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYZtyve8W',
-      searchQuery: '어고트론 HX 45-475-216'
+      searchQuery: '어고트론 HX 45-475-216',
+      drawback: '9kg 미만 모니터에는 과한 스펙이고, 암이 뒤로 나가는 만큼 책상과 벽 간격이 필요합니다.',
+      notFor: '27인치 이하 가벼운 모니터 한 대만 올리는 분'
     },
 
     /* ── 독·허브·SSD ────────────────────────────────────────── */
@@ -476,7 +500,9 @@
       pair: ['studio-display-2026', 'samsung-t9-4tb'],
       image: 'images/caldigit-ts5.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY0rgiVIi',
-      searchQuery: '칼디짓 TS5 썬더볼트5 도킹스테이션'
+      searchQuery: '칼디짓 TS5 썬더볼트5 도킹스테이션',
+      drawback: 'TB5 속도는 TB5 호스트에서만 나오고, 국내 정품·AS 여부를 따로 확인해야 합니다.',
+      notFor: 'M4 이하 맥에서 80Gbps를 기대하는 분, 예산이 60만원 이하인 분'
     },
     {
       id: 'caldigit-ts4',
@@ -511,7 +537,9 @@
       pair: ['dell-u3225qe', 'samsung-t9-4tb'],
       image: 'images/caldigit-ts4.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY1Cfoy1Q',
-      searchQuery: '칼디짓 TS4 썬더볼트4 도킹스테이션'
+      searchQuery: '칼디짓 TS4 썬더볼트4 도킹스테이션',
+      drawback: '98W 충전이라 16인치 맥북 프로를 최대 속도로 충전하기에는 부족합니다.',
+      notFor: '최신 TB5 기기와 140W 충전이 필요한 분'
     },
     {
       id: 'ugreen-revodok-max-213',
@@ -546,7 +574,9 @@
       pair: ['lg-gram-16-2026', 'samsung-t9-4tb'],
       image: 'images/ugreen-revodok-max-213.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY19AHWmG',
-      searchQuery: '유그린 Revodok Max 213 썬더볼트4'
+      searchQuery: '유그린 Revodok Max 213 썬더볼트4',
+      drawback: '90W 충전이라 16인치 맥북 프로나 고성능 윈도우 노트북에는 충전이 모자랄 수 있습니다.',
+      notFor: '8K 60Hz 출력이나 140W 충전이 필요한 분'
     },
     {
       id: 'synology-ds925plus',
@@ -581,7 +611,9 @@
       pair: ['samsung-9100-pro-4tb', 'samsung-t9-4tb'],
       image: 'images/synology-ds925plus.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY3gb6N6y',
-      searchQuery: '시놀로지 DS925+ 4베이 NAS'
+      searchQuery: '시놀로지 DS925+ 4베이 NAS',
+      drawback: '하드값이 본체와 맞먹고, 2.5GbE를 쓰려면 공유기와 PC 랜까지 2.5G여야 합니다.',
+      notFor: '백업 없이 파일 몇 개만 모아 두려는 분, 침실 책상처럼 조용해야 하는 자리'
     },
     {
       id: 'samsung-t9-4tb',
@@ -616,7 +648,9 @@
       pair: ['samsung-9100-pro-4tb', 'caldigit-ts5'],
       image: 'images/samsung-t9-4tb.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY4k72jLN',
-      searchQuery: '삼성 포터블 SSD T9 4TB MU-PG4T0B'
+      searchQuery: '삼성 포터블 SSD T9 4TB MU-PG4T0B',
+      drawback: 'Gen2x2 20Gbps는 그 포트가 있는 PC에서만 나오고, 맥에서는 10Gbps로 동작합니다.',
+      notFor: '맥에서 2,000MB/s를 기대하는 분, 2TB면 충분한 분'
     },
     {
       id: 'samsung-9100-pro-4tb',
@@ -651,7 +685,9 @@
       pair: ['mac-mini-m4', 'synology-ds925plus'],
       image: 'images/samsung-9100-pro-4tb.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY5hZEsvc',
-      searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW'
+      searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW',
+      drawback: 'PCIe 5.0 슬롯과 방열판이 필요하고, 맥에는 장착할 수 없습니다.',
+      notFor: '맥북·맥미니 사용자, 방열판이 없는 얇은 노트북'
     },
 
     /* ── 키보드·마우스 ───────────────────────────────────────── */
@@ -666,7 +702,7 @@
       summary: 'OLED 창과 노브가 달린 75% 기계식',
       price: 419000,
       listPrice: null,
-      priceSource: '에누리 최저가',
+      priceSource: '에누리 가격비교',
       checkedAt: '2026-12-11',
       specs: [
         ['배열', '83키 75%'],
@@ -688,7 +724,9 @@
       pair: ['gpro-superlight-2-dex', 'benq-screenbar-halo-2'],
       image: 'images/rog-azoth.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY6hrkvv2',
-      searchQuery: 'ASUS ROG 아조스 화이트 NX Snow'
+      searchQuery: 'ASUS ROG 아조스 화이트 NX Snow',
+      drawback: '한글 각인이 없고 75%라 숫자패드가 없어 엑셀 숫자 입력이 많은 분께는 불편합니다.',
+      notFor: '숫자 입력이 많은 회계·데이터 작업, 조용한 사무실'
     },
     {
       id: 'blackwidow-v4-pro',
@@ -723,7 +761,9 @@
       pair: ['gpro-superlight-2-dex', 'rog-azoth'],
       image: 'images/blackwidow-v4-pro.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY7ib1r8m',
-      searchQuery: '레이저 블랙위도우 V4 프로 한글'
+      searchQuery: '레이저 블랙위도우 V4 프로 한글',
+      drawback: '풀배열 폭이 45cm를 넘고 그린 축 클릭음이 커서 통화·사무실에서 부담됩니다.',
+      notFor: '무선을 쓰려는 분, 조용한 환경이 필요한 분'
     },
     {
       id: 'keychron-q13-pro-max',
@@ -758,7 +798,9 @@
       pair: ['gpro-superlight-2-dex', 'mx-creative-console'],
       image: 'images/keychron-q13-pro-max.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY8NfSV6O',
-      searchQuery: '키크론 Q13 Pro Max'
+      searchQuery: '키크론 Q13 Pro Max',
+      drawback: '앨리스 배열은 적응에 1~2주 걸리고, 알루미늄이라 무겁고 소리가 울립니다.',
+      notFor: '첫 기계식 키보드를 찾는 분, 휴대가 필요한 분'
     },
     {
       id: 'mx-creative-console',
@@ -792,7 +834,9 @@
       pair: ['studio-display-2026', 'keychron-q13-pro-max'],
       image: 'images/mx-creative-console.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY9T5laDI',
-      searchQuery: '로지텍 MX Creative Console'
+      searchQuery: '로지텍 MX Creative Console',
+      drawback: '유선 전용이고, 주력 앱이 프리셋에 없으면 직접 매핑해야 합니다.',
+      notFor: '포토샵·프리미어를 거의 쓰지 않는 분, 책상 케이블이 이미 많은 분'
     },
     {
       id: 'magic-keyboard-touch-id',
@@ -820,14 +864,16 @@
         'Touch ID는 Apple 실리콘 맥에서만 동작합니다. 인텔 맥·윈도우에서는 일반 키보드입니다.',
         '풀배열이라 폭 42cm입니다. 마우스 공간을 계산하세요.',
         '키감은 펜타그래프입니다. 기계식에 익숙하면 얕게 느껴집니다.',
-        '최저가가 22만원대까지 내려갑니다. 색상(화이트/블랙)별 가격을 확인하세요.'
+        '최저 기록이 22만원대까지 내려갑니다. 색상(화이트/블랙)별 가격을 확인하세요.'
       ],
       commissionNote: '25만원, 3% 기준 약 7,500원. 맥미니·스튜디오 구매 시 함께 담기는 비율이 높습니다.',
       tags: ['매직키보드', '애플', 'TouchID', '맥', '숫자패드'],
       pair: ['mac-mini-m4', 'studio-display-2026'],
       image: 'images/magic-keyboard-touch-id.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZaQcysLI',
-      searchQuery: 'Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A'
+      searchQuery: 'Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A',
+      drawback: 'Touch ID는 애플 실리콘 맥에서만 동작하고, 펜타그래프 키감이라 기계식에 익숙하면 얕게 느껴집니다.',
+      notFor: '윈도우 PC와 함께 쓰려는 분, 타건감을 중시하는 분'
     },
     {
       id: 'gpro-superlight-2-dex',
@@ -862,7 +908,9 @@
       pair: ['rog-azoth', 'mx-creative-console'],
       image: 'images/gpro-superlight-2-dex.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZbN8lRam',
-      searchQuery: '로지텍 G PRO X SUPERLIGHT 2 DEX'
+      searchQuery: '로지텍 G PRO X SUPERLIGHT 2 DEX',
+      drawback: 'DEX는 오른손 전용 비대칭이고, 8,000Hz는 전용 동글과 고성능 PC에서만 나옵니다.',
+      notFor: '왼손 사용자, 사무용으로 조용한 클릭을 원하는 분'
     },
 
     /* ── 책상·의자·조명·음향 ─────────────────────────────────── */
@@ -899,7 +947,9 @@
       pair: ['flexispot-e7-pro', 'ergotron-hx'],
       image: 'images/aeron-b.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZcmrorcG',
-      searchQuery: '허먼밀러 뉴 에어론 체어 B 사이즈'
+      searchQuery: '허먼밀러 뉴 에어론 체어 B 사이즈',
+      drawback: '반품 시 왕복 배송비가 크고, 메쉬 좌판은 겨울에 차갑게 느껴집니다.',
+      notFor: '예산 100만원 이하, 푹신한 쿠션 좌판을 원하는 분'
     },
     {
       id: 'steelcase-leap-v2',
@@ -934,7 +984,9 @@
       pair: ['flexispot-e7-pro', 'benq-screenbar-halo-2'],
       image: 'images/steelcase-leap-v2.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZcPNfBoi',
-      searchQuery: '스틸케이스 립 V2 Leap V2'
+      searchQuery: '스틸케이스 립 V2 Leap V2',
+      drawback: '패브릭 등판이라 여름 통풍이 메쉬보다 떨어지고, 커스터마이징은 4~8주 걸립니다.',
+      notFor: '더위를 많이 타는 분, 바로 받아야 하는 분'
     },
     {
       id: 'sonos-era-300',
@@ -969,7 +1021,9 @@
       pair: ['hd-660s2', 'odyssey-oled-g8'],
       image: 'images/sonos-era-300.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZdTrCDls',
-      searchQuery: '소노스 Era 300'
+      searchQuery: '소노스 Era 300',
+      drawback: '한 대로는 스테레오가 아니고, PC 상시 연결에는 후면 버튼으로 전환해야 합니다.',
+      notFor: '3.5mm 입력만 쓰는 분, 20만원대 스피커를 찾는 분'
     },
     {
       id: 'flexispot-e7-pro',
@@ -1004,7 +1058,9 @@
       pair: ['aeron-b', 'ergotron-hx'],
       image: 'images/flexispot-e7-pro.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZeW73Eu4',
-      searchQuery: '플렉시스팟 E7 Pro 모션데스크'
+      searchQuery: '플렉시스팟 E7 Pro 모션데스크',
+      drawback: '상판 포함 여부에 따라 가격이 달라지고, 40kg대 화물이라 배송·조립 조건을 확인해야 합니다.',
+      notFor: '상판을 따로 준비한 분, 조립을 직접 하기 어려운 분'
     },
     {
       id: 'hd-660s2',
@@ -1039,7 +1095,9 @@
       pair: ['sonos-era-300', 'benq-screenbar-halo-2'],
       image: 'images/hd-660s2.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZfYb7keO',
-      searchQuery: '젠하이저 HD 660S2'
+      searchQuery: '젠하이저 HD 660S2',
+      drawback: '오픈형이라 소리가 새고, 300Ω라 온보드 출력으로는 부족해 DAC·앰프 예산이 더 듭니다.',
+      notFor: '조용하지 않은 공간에서 쓰거나 통화용 마이크가 필요한 분'
     },
     {
       id: 'benq-screenbar-halo-2',
@@ -1074,7 +1132,9 @@
       pair: ['studio-display-2026', 'ergotron-hx'],
       image: 'images/benq-screenbar-halo-2.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZgZMqCqW',
-      searchQuery: '벤큐 스크린바 헤일로 2'
+      searchQuery: '벤큐 스크린바 헤일로 2',
+      drawback: '모니터 두께·베젤에 따라 클립이 안 맞고, 곡면에는 별도 브래킷이 필요합니다.',
+      notFor: '노트북 화면용 조명을 찾는 분, USB 전원 여유가 없는 분'
     }
   ];
 })();

@@ -30,4 +30,23 @@
       category: category
     });
   }, true);
+
+  /* 비교표·질문 카드 선택 (guide_pick) — data-jump 버튼과 질문 카드 열기 */
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var q = t.closest('details.dec > summary');
+    if (q && typeof window.gtag === 'function') {
+      var d = q.parentNode;
+      if (!d.getAttribute('data-seen')) {
+        d.setAttribute('data-seen', '1');
+        window.gtag('event', 'guide_pick', { source: 'question', target_cat: '' });
+      }
+      return;
+    }
+    var b = t.closest('[data-jump]');
+    if (b && typeof window.gtag === 'function') {
+      window.gtag('event', 'guide_pick', { source: b.getAttribute('data-from') || 'front', target_cat: b.getAttribute('data-jump') || '' });
+    }
+  }, true);
 })();
