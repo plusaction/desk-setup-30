@@ -762,6 +762,7 @@ s { text-decoration-thickness: 1px; }
 
 
 
+
 /* @front-css — 첫 화면 재설계(안내·한눈에 비교·질문형 가이드) 2026-12-11 */
 .brief{padding:10px 0 4px}
 .brief-in{display:flex;flex-direction:column;gap:6px}
