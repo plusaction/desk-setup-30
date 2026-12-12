@@ -131,8 +131,8 @@
         '<div class="card-body">' +
           '<span class="card-cat">' + esc(p._cat.name) + '</span>' +
           '<h3 class="card-title"><a class="ttl" href="#p=' + encodeURIComponent(p.id) + '">' + esc(p.short) + '</a></h3>' +
-          '<p class="card-summary">' + esc(p.summary) + '</p>' +
-          (p.drawback ? '<p class="card-caution"><b>아쉬운 점</b> ' + esc(p.drawback) + '</p>' : '') +
+          '<div class="card-pros"><span class="card-pros-lb">장점</span>' +
+            '<p class="card-pros-tx">' + esc(p.summary) + '</p></div>' +
           '<div class="card-price">' +
             '<strong>' + won(p.price) + '</strong>' +
             (p.listPrice ? '<span class="was"><s>' + won(p.listPrice) + '</s><span class="off">' + off + '%</span></span>' : '') +
@@ -353,10 +353,10 @@
         '<div class="pm-price-meta"><b>' + esc(p.priceSource) + '</b>' + esc(p.checkedAt) + ' 확인 판매가 · 시점·판매처별 변동 가능</div>' +
       '</div>' +
 
-      '<div class="pm-sec pm-reason"><h4>선택 이유</h4><p>' + esc(p.reasons) + '</p></div>' +
-
       (p.drawback ? '<div class="pm-sec pm-caution"><h4>아쉬운 점</h4><p>' + esc(p.drawback) + '</p>' +
         (p.notFor ? '<p class="pm-notfor"><b>이런 분께는 비추천</b> ' + esc(p.notFor) + '</p>' : '') + '</div>' : '') +
+
+      '<div class="pm-sec pm-reason"><h4>선택 이유</h4><p>' + esc(p.reasons) + '</p></div>' +
 
       '<div class="pm-sec"><h4>구매 전 체크포인트</h4><ul class="pm-checks">' +
         p.checkpoints.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') +

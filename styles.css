@@ -279,19 +279,30 @@ s { text-decoration-thickness: 1px; }
   color: var(--c, var(--accent)); margin-bottom: 3px;
 }
 .card-title {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-size: 13.5px; line-height: 1.34; font-weight: 700; letter-spacing: -0.02em;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-  min-height: 2.68em;
+  word-break: keep-all;
+  min-height: 1.34em;
 }
 .card-title a { color: inherit; }
 .card-title a:focus-visible { outline-offset: 1px; }
-.card-summary {
+/* 장점 박스 — 목록 카드에서 강조하는 유일한 문장. 잘리지 않도록 클램프 없음. */
+.card-pros {
   margin: 0 0 9px;
-  font-size: 11.5px; line-height: 1.45; color: var(--sub);
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-  word-break: keep-all;
-  min-height: 2.9em;
+  padding: 7px 9px 8px;
+  border-radius: 10px;
+  background: var(--tint, rgba(0, 0, 0, .035));
+  border-left: 3px solid var(--c, var(--accent));
+}
+.card-pros-lb {
+  display: block;
+  font-size: 10px; font-weight: 800; letter-spacing: .02em;
+  color: var(--c, var(--accent)); margin-bottom: 2px;
+}
+.card-pros-tx {
+  margin: 0;
+  font-size: 12px; line-height: 1.5; color: var(--ink); font-weight: 500;
+  word-break: keep-all; overflow-wrap: anywhere;
 }
 .card-price { margin-top: auto; display: block; }
 .card-price strong {
@@ -706,7 +717,7 @@ s { text-decoration-thickness: 1px; }
   .card-visual { height: 104px; }
   .card-visual .card-icon { width: 44px; height: 44px; }
   .card-title { font-size: 14.5px; }
-  .card-summary { font-size: 12px; }
+  .card-pros-tx { font-size: 12px; }
   .card-price strong { font-size: 17px; }
   .guide-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -721,7 +732,7 @@ s { text-decoration-thickness: 1px; }
   .card-visual .card-icon { width: 50px; height: 50px; }
   .card-body { padding: 13px 13px 12px; }
   .card-title { font-size: 15px; min-height: 2.7em; }
-  .card-summary { font-size: 12.5px; }
+  .card-pros-tx { font-size: 12.5px; }
   .card-price strong { font-size: 18px; }
   .btn-buy { height: 36px; font-size: 12px; }
   .btn-cmp { height: 36px; width: 46px; font-size: 11px; }
@@ -815,9 +826,7 @@ s { text-decoration-thickness: 1px; }
 .dec-go{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 12px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink,#fff);font-size:12px;font-weight:700}
 .dec-go:active{opacity:.85}
 
-.card-caution{margin:6px 0 0;font-size:11.5px;line-height:1.45;color:var(--sub);
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card-caution b{color:var(--ink);font-weight:700;margin-right:2px}
+/* 카드에서 아쉬운 점은 쓰지 않는다(상세 모달 전용). */
 .pm-caution{background:rgba(0,0,0,.035);border-radius:12px;padding:10px 12px}
 .pm-caution h4{color:var(--ink)}
 .pm-notfor{margin:6px 0 0;font-size:12.5px;line-height:1.55;color:var(--sub)}
