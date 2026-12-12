@@ -59,7 +59,7 @@
   gtag('config', 'G-P07TJH84VG');
 </script>
 <script src="analytics.js" defer></script>
-<link rel="stylesheet" href="styles.css?v=20261212c">
+<link rel="stylesheet" href="styles.css?v=20261212d">
 </head>
 <body>
 
@@ -139,10 +139,10 @@
 <style>
 /* ── 첫 화면 상단 슬림 레이아웃 (2026-12-11) ────────────────── */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.slimin{max-width:1080px;margin:0 auto;padding:0 16px}
+.slimin{width:100%;max-width:1080px;margin:0 auto;padding:0 16px}
 /* 상황별 추천 3개 — 모바일 1단 3줄, 데스크톱 3열 */
 .pick3{margin:9px 0 0}
-.pick3-in{padding:0 16px}
+.pick3-in{width:100%;max-width:1080px;margin:0 auto;padding:0 16px}
 .pick3 h2{display:flex;align-items:baseline;gap:6px;font-size:12px;letter-spacing:.02em;
   color:var(--sub,#6c7a74);margin:0 0 6px;font-weight:800}
 .pick3-hint{font-size:10.5px;font-weight:600;opacity:.85}
@@ -185,8 +185,9 @@
 .slim-body .trust-method,.slim-body .trust-disc{margin:0;font-size:11px;line-height:1.55;color:var(--sub,#6c7a74)}
 .slim-body .brief-safety{margin:0}
 /* 한눈에 비교 · 선택 가이드 접이식 */
-.gfold{margin:10px 0 0;border-top:1px solid var(--line,#dde5e1);border-bottom:1px solid var(--line,#dde5e1);
-  background:var(--surface,#fff)}
+.gfold{width:calc(100% - 32px);max-width:1032px;margin:12px auto 0;
+  border:1px solid var(--line,#dde5e1);border-radius:12px;background:var(--surface,#fff);overflow:hidden}
+.gfold-body .wrap{max-width:none;padding-left:16px;padding-right:16px}
 .gfold>summary{list-style:none;cursor:pointer;display:block;padding:11px 0}
 .gfold>summary::-webkit-details-marker{display:none}
 .gfold-sum{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;
@@ -196,6 +197,13 @@
 .gfold[open] .gfold-x::after{content:"접기";font-size:11px}
 .gfold-body .glance{padding-top:10px}
 .gfold-body .decisions{padding-bottom:14px}
+/* PC 넓은 화면: 안내 바·상황별 추천 3개·한눈에 비교 바를 같은 컨테이너 폭(1080)에 맞춤 */
+@media(min-width:760px){
+  .slimin{padding:0 24px}
+  .pick3-in{padding:0 24px}
+  .gfold{width:calc(100% - 48px)}
+  .gfold-body .wrap{padding-left:24px;padding-right:24px}
+}
 </style>
 <section class="pick3" aria-label="상황별 추천 3개">
   <div class="pick3-in">
@@ -928,6 +936,6 @@
 
 <script src="data/products.js" defer></script>
 <script src="data/guides.js" defer></script>
-<script src="app.js?v=20261212c" defer></script>
+<script src="app.js?v=20261212d" defer></script>
 </body>
 </html>
