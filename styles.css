@@ -678,7 +678,7 @@ s { text-decoration-thickness: 1px; }
 .cmp-th { display: flex; flex-direction: column; gap: 3px; }
 .cmp-th .k { font-size: 9.5px; font-weight: 700; color: var(--c, var(--accent)); }
 .cmp-th .cmp-img {
-  width: 100%; height: auto; aspect-ratio: 1 / 1; display: block;
+  width: 100%; max-width: 320px; height: auto; aspect-ratio: 1 / 1; display: block;
   object-fit: contain; object-position: center;
   background: #fff; border: 1px solid var(--line-2); border-radius: 10px;
   margin: 0 0 6px; padding: 6px;
@@ -867,4 +867,9 @@ s { text-decoration-thickness: 1px; }
   .glance-table tbody tr:last-child{border-bottom:0}
   .g-name{display:inline;font-size:13px}
   .g-n{margin-left:5px;display:inline}
+}
+
+/* 나란히 비교는 데스크톱에서 모달을 넓게 (이미지를 크게 보여 준다) */
+@media (min-width: 900px) {
+  .modal-panel:has(.cmp-wrap) { max-width: 960px; }
 }
