@@ -1,5 +1,5 @@
 /* 데스크셋업 30 — 상품 데이터
- * 가격 확인일: 2026-12-12 (쿠팡·제조사 공식몰·가격비교 사이트)
+ * 가격 확인일: 2026-12-13 (쿠팡·제조사 공식몰·가격비교 사이트)
  * affiliateUrl 은 쿠팡 파트너스 제휴 링크(link.coupang.com/a/..., ID AF8029035)이고,
  * image 는 images/{id}.jpg 에 내려받아 둔 실제 상품 이미지입니다.
  */
@@ -32,7 +32,7 @@
       price: 3970000,
       listPrice: null,
       priceSource: 'Apple 공식 스토어',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['칩', 'M6 12코어 CPU · 12코어 GPU'],
         ['메모리', '32GB 통합 메모리'],
@@ -68,7 +68,7 @@
       price: 4646000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['CPU', 'AMD 라이젠AI 9 HX 370 (12코어)'],
         ['GPU', 'RTX 5070 8GB (TGP 90W)'],
@@ -104,7 +104,7 @@
       price: 2649000,
       listPrice: null,
       priceSource: '삼성전자 공식 판매점',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
         ['메모리', '16GB LPDDR5x'],
@@ -140,7 +140,7 @@
       price: 2191840,
       listPrice: 2490000,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['칩', 'M5 10코어 CPU · 10코어 GPU'],
         ['메모리', '16GB'],
@@ -165,38 +165,38 @@
       notFor: '무거운 영상·3D 작업을 한 대로 끝내려는 분'
     },
     {
-      id: 'mac-mini-m4',
+      id: 'mac-mini-m6',
       icon: 'i-desktop',
       rank: 5,
       cat: 'pc',
       brand: 'Apple',
-      name: 'Apple 맥미니 M4 (10코어 CPU·GPU, 16GB, 512GB)',
-      short: '맥미니 M4',
+      name: 'Apple 맥미니 M6 (12코어 CPU·GPU, 16GB, 512GB)',
+      short: '맥미니 M6',
       summary: '모니터 뒤에 숨는 책상용 미니 PC',
-      price: 1521000,
-      listPrice: 1679000,
+      price: 1728660,
+      listPrice: 1839000,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
-        ['칩', 'M4 10코어 CPU · 10코어 GPU'],
-        ['메모리', '16GB'],
+        ['칩', 'M6 12코어 CPU · 12코어 GPU'],
+        ['메모리', '16GB (24·32GB 선택)'],
         ['저장', '512GB SSD'],
         ['크기', '12.7cm 각'],
-        ['단자', '썬더볼트4 3, HDMI, 기가비트 랜'],
+        ['단자', '썬더볼트4 3, HDMI, 2.5Gb 랜'],
         ['무게', '0.67kg']
       ],
-      reasons: '노트북을 들고 다니면서 책상에는 고정 PC를 두는 구성입니다. 같은 M4라도 발열 여유가 있어 오래 돌리는 빌드·인코딩에 안정적이고, 책상 위를 거의 차지하지 않습니다.',
+      reasons: '노트북을 들고 다니면서 책상에는 고정 PC를 두는 구성입니다. 2026년 9월부터 M4를 대신한 M6 세대로, 같은 12.7cm 본체에 12코어 CPU·GPU와 2.5Gb 랜, Wi-Fi 7·블루투스 6을 담았습니다. 쿠팡 로켓배송가가 정가 1,839,000원보다 11만원가량 싸고, 책상 위를 거의 차지하지 않습니다.',
       checkpoints: [
         '모니터·키보드·마우스는 별도입니다. 총비용을 함께 계산하세요.',
-        '16GB로 로컬 모델·도커를 어디까지 돌릴지 먼저 정하세요. 24GB 이상은 주문 옵션입니다.',
+        '16GB로 로컬 모델·도커를 어디까지 돌릴지 먼저 정하세요. 24GB·32GB는 주문 옵션입니다.',
         '512GB는 외장 SSD 전제로 보세요. 사진·영상 원본은 외장으로 빼는 구성이 안전합니다.',
-        '전원 버튼이 아래쪽입니다. 책상 배치와 멀티탭 위치를 미리 정하세요.'
+        '후면 랜은 2.5Gb이고 썬더볼트는 4입니다. 썬더볼트5 속도가 필요하면 M5 Pro 모델을 봐야 합니다.'
       ],
-      tags: ['맥미니', 'M4', '미니PC', '데스크톱', 'macOS'],
+      tags: ['맥미니', 'M6', '미니PC', '데스크톱', 'macOS'],
       pair: ['studio-display-2026', 'benq-screenbar-halo-2'],
-      image: 'images/mac-mini-m4.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jkYRaeSZxc',
-      searchQuery: 'Apple 맥미니 M4 16GB 512GB',
+      image: 'images/mac-mini-m6.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jq1032VhjU',
+      searchQuery: 'Apple 맥미니 M6 16GB 512GB',
       drawback: '모니터·키보드·마우스가 별도라 총비용이 본체 가격보다 커집니다.',
       notFor: '이동이 잦은 분, 모니터·입력장치를 새로 사야 하는 분'
     },
@@ -209,10 +209,10 @@
       name: 'LG전자 2026 그램 16 (코어 울트라5, 16GB, 256GB, Free DOS)',
       short: 'LG 그램 16 2026',
       summary: '1.2kg대 16인치 사무용',
-      price: 1741000,
+      price: 1811000,
       listPrice: 1850000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
         ['메모리', '16GB'],
@@ -250,7 +250,7 @@
       price: 2999000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치 5120×2880 (5K)'],
         ['밝기', '600니트'],
@@ -267,7 +267,7 @@
         '쿠팡 299만원이지만 하이마트 등에서 240만원대 초반에 판매된 기록이 있습니다. 구매 전 다른 판매처 가격을 비교하세요.'
       ],
       tags: ['스튜디오디스플레이', '5K', '맥', '나노텍스처', '27인치'],
-      pair: ['mac-mini-m4', 'caldigit-ts5'],
+      pair: ['mac-mini-m6', 'caldigit-ts5'],
       image: 'images/studio-display-2026.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYTbLDE96',
       searchQuery: 'Apple Studio Display 2026 Nano-texture 기울기 조절 스탠드',
@@ -286,7 +286,7 @@
       price: 1990000,
       listPrice: 2210000,
       priceSource: 'LG전자 공식몰(혜택가)',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치 3840×2160 OLED'],
         ['주사율', '240Hz (FHD 480Hz 듀얼모드)'],
@@ -322,7 +322,7 @@
       price: 1299000,
       listPrice: 1495000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '31.5인치 3840×2160 IPS Black'],
         ['주사율', '120Hz'],
@@ -358,7 +358,7 @@
       price: 1690000,
       listPrice: 1990000,
       priceSource: '벤큐 공식 판매점',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치 3840×2160 IPS Black'],
         ['색역', 'DCI-P3 98%, sRGB 99%'],
@@ -394,7 +394,7 @@
       price: 1299000,
       listPrice: 1389000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '34인치 3440×1440 QD-OLED (평면, 21:9)'],
         ['주사율', '144Hz, 0.03ms(GTG)'],
@@ -432,7 +432,7 @@
       price: 394000,
       listPrice: 552000,
       priceSource: '오늘의집',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['지원', '최대 49인치, 9.1~19.1kg'],
         ['클램프', '상판 두께 1~6.6cm'],
@@ -469,7 +469,7 @@
       price: 699000,
       listPrice: 729000,
       priceSource: 'SSG',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['포트', '15개'],
         ['썬더볼트', 'TB5 4개 (80Gbps, 부스트 120Gbps)'],
@@ -505,7 +505,7 @@
       price: 599000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['포트', '18개'],
         ['썬더볼트', 'TB4 3개 (40Gbps)'],
@@ -541,7 +541,7 @@
       price: 419986,
       listPrice: null,
       priceSource: '유그린 공식몰',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['포트', '13개'],
         ['썬더볼트', 'TB4 40Gbps'],
@@ -577,7 +577,7 @@
       price: 1246000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['베이', '4베이 (DX525로 9베이 확장)'],
         ['CPU', 'AMD 라이젠 V1500B 4코어 8스레드'],
@@ -613,7 +613,7 @@
       price: 1413610,
       listPrice: 1635000,
       priceSource: '에누리 가격비교(최저가)',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['용량', '4TB'],
         ['인터페이스', 'USB 3.2 Gen2x2 (20Gbps)'],
@@ -649,7 +649,7 @@
       price: 1905600,
       listPrice: 1985000,
       priceSource: 'SSG(정품)',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['인터페이스', 'PCIe 5.0 x4'],
         ['용량', '4TB TLC'],
@@ -666,7 +666,7 @@
         '정품과 병행 가격 차가 큽니다(150만원대 후반 vs 190만원). AS 조건을 확인하세요.'
       ],
       tags: ['NVMe', 'SSD', 'PCIe5', '삼성', '4TB'],
-      pair: ['mac-mini-m4', 'synology-ds925plus'],
+      pair: ['mac-mini-m6', 'synology-ds925plus'],
       image: 'images/samsung-9100-pro-4tb.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY5hZEsvc',
       searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW',
@@ -687,7 +687,7 @@
       price: 439000,
       listPrice: null,
       priceSource: '에누리 가격비교',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '83키 75%'],
         ['스위치', 'ROG NX Snow 리니어 40g'],
@@ -723,7 +723,7 @@
       price: 349000,
       listPrice: null,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '풀배열 109키'],
         ['스위치', 'Razer 옐로우(리니어)'],
@@ -759,7 +759,7 @@
       price: 269000,
       listPrice: 325000,
       priceSource: '키크론 공식몰',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '앨리스(Alice) 배열'],
         ['바디', '알루미늄'],
@@ -792,10 +792,10 @@
       name: '로지텍 MX Creative Console (키패드+다이얼)',
       short: 'MX 크리에이티브 콘솔',
       summary: '포토샵·프리미어 단축키를 손끝에',
-      price: 318400,
+      price: 301390,
       listPrice: null,
-      priceSource: 'G마켓',
-      checkedAt: '2026-12-12',
+      priceSource: '다나와 가격비교(최저가)',
+      checkedAt: '2026-12-13',
       specs: [
         ['조작', 'LCD 버튼 9개 + 다이얼'],
         ['연결', '유선 USB-C'],
@@ -830,7 +830,7 @@
       price: 249000,
       listPrice: null,
       priceSource: 'Apple 공식 스토어',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '110키 풀배열'],
         ['생체인증', 'Touch ID'],
@@ -847,7 +847,7 @@
         '최저 기록이 22만원대까지 내려갑니다. 색상(화이트/블랙)별 가격을 확인하세요.'
       ],
       tags: ['매직키보드', '애플', 'TouchID', '맥', '숫자패드'],
-      pair: ['mac-mini-m4', 'studio-display-2026'],
+      pair: ['mac-mini-m6', 'studio-display-2026'],
       image: 'images/magic-keyboard-touch-id.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkZaQcysLI',
       searchQuery: 'Apple 매직 키보드 Touch ID 숫자 키패드 한국어 MXK73KH/A',
@@ -866,7 +866,7 @@
       price: 144000,
       listPrice: null,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['무게', '60g'],
         ['센서', 'HERO 2, 44,000DPI'],
@@ -904,7 +904,7 @@
       price: 2278000,
       listPrice: null,
       priceSource: '신세계백화점(허먼밀러 공식딜러)',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['등판', '8Z 펠리클 메쉬'],
         ['요추', 'PostureFit SL'],
@@ -940,7 +940,7 @@
       price: 1567500,
       listPrice: null,
       priceSource: '프론티어코리아(공식몰)',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['등판', 'LiveBack'],
         ['좌판', '시트 슬라이드(깊이 조절)'],
@@ -976,7 +976,7 @@
       price: 706500,
       listPrice: 942000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['드라이버', '트위터 3 + 우퍼 3'],
         ['사운드', '돌비 애트모스'],
@@ -1012,7 +1012,7 @@
       price: 659000,
       listPrice: 959000,
       priceSource: '한샘몰',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['모터', '듀얼모터'],
         ['높이', '63.5~128.5cm (프레임 기준)'],
@@ -1048,7 +1048,7 @@
       price: 525300,
       listPrice: 799000,
       priceSource: '젠하이저 공식몰',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['형태', '오픈형 오버이어'],
         ['드라이버', '38mm 다이나믹'],
@@ -1084,7 +1084,7 @@
       price: 279000,
       listPrice: null,
       priceSource: '벤큐 공식몰',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['형식', '모니터 조명'],
         ['광원', '전면·후면 LED'],
@@ -1120,7 +1120,7 @@
       price: 2890000,
       listPrice: 3275000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['칩셋', '인텔 코어 Ultra5 (팬서레이크)'],
         ['메모리', '16GB 온보드'],
@@ -1150,7 +1150,7 @@
       price: 1203500,
       listPrice: 1390000,
       priceSource: '쿠팡 로켓배송',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['칩', 'Apple A18 Pro'],
         ['메모리', '8GB 통합 메모리'],
@@ -1180,7 +1180,7 @@
       price: 1233990,
       listPrice: 1233990,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['칩셋', '인텔 코어 Ultra5'],
         ['메모리', '16GB'],
@@ -1210,7 +1210,7 @@
       price: 1998570,
       listPrice: 2219000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['CPU', 'AMD 라이젠7 8000 시리즈'],
         ['메모리', '32GB'],
@@ -1240,7 +1240,7 @@
       price: 1418310,
       listPrice: 1890000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '31.5형(79.9cm) 4K UHD'],
         ['패널', 'OLED(올레드 evo)'],
@@ -1270,7 +1270,7 @@
       price: 1019000,
       listPrice: 1290000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치(67.8cm) QHD'],
         ['패널', 'QD-OLED'],
@@ -1299,7 +1299,7 @@
       price: 1499000,
       listPrice: 1499000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치(81cm) 4K UHD'],
         ['패널', 'QD-OLED'],
@@ -1328,7 +1328,7 @@
       price: 790000,
       listPrice: 845000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치(69cm) QHD'],
         ['패널', 'OLED'],
@@ -1358,7 +1358,7 @@
       price: 899000,
       listPrice: 899000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5'],
         ['충전', '노트북 충전 겸용(상품 페이지 표기 확인)'],
@@ -1387,7 +1387,7 @@
       price: 509000,
       listPrice: 699000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5 (120Gbps)'],
         ['충전', '최대 140W'],
@@ -1417,7 +1417,7 @@
       price: 417680,
       listPrice: 539710,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5 (120Gbps)'],
         ['충전', '최대 140W'],
@@ -1446,7 +1446,7 @@
       price: 199000,
       listPrice: 199000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['대응', '맥미니 M4·M5·M6'],
         ['포트', '11포트'],
@@ -1456,7 +1456,7 @@
       reasons: '맥미니 본체 아래에 결합하는 형태의 11포트 허브입니다. 맥미니는 포트가 적어 모니터·SSD·랜을 꽂으면 금방 차는데, 본체와 같은 실버 알루미늄으로 붙여 책상 위 부피를 늘리지 않습니다. 20만원 아래에서 트리플 모니터까지 노리는 구성입니다.',
       checkpoints: ['맥미니 세대(M4/M5/M6)별 결합 방식이 다릅니다. 주문 전 세대를 확인하세요.', '트리플 모니터는 해상도·주사율 조합에 제한이 있습니다.', '외장 SSD 장착은 별도 규격 확인이 필요합니다.'],
       tags: ['위즈플랫', '맥미니허브', '11포트', 'M490', '맥미니M4'],
-      pair: ['mac-mini-m4', 'samsung-t9-4tb'],
+      pair: ['mac-mini-m6', 'samsung-t9-4tb'],
       image: 'images/wizplat-m490-ultra.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jnQ7Njf4p2',
       searchQuery: '위즈플랫 M490 ULTRA 맥미니 도킹',
@@ -1475,7 +1475,7 @@
       price: 123700,
       listPrice: 145000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['연결', '무선(로지볼트·블루투스)'],
         ['특징', '엄지 휠·제스처 버튼'],
@@ -1504,7 +1504,7 @@
       price: 189000,
       listPrice: 225000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '65% (텐키리스)'],
         ['스위치', '마그네틱(자석축)'],
@@ -1534,7 +1534,7 @@
       price: 89000,
       listPrice: 119000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '75%'],
         ['스위치', '마그네틱(자석축)'],
@@ -1564,7 +1564,7 @@
       price: 69910,
       listPrice: 97700,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['배열', '68키'],
         ['스위치', '마그네틱(자석축)'],
@@ -1594,7 +1594,7 @@
       price: 809000,
       listPrice: 1013000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['상판', '1600mm(모던아카시아)'],
         ['프레임', '빈티지블랙'],
@@ -1624,7 +1624,7 @@
       price: 258000,
       listPrice: 308000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['상판', '원목(내추럴)'],
         ['폭', '700~1600mm 선택'],
@@ -1654,7 +1654,7 @@
       price: 278100,
       listPrice: 329000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['브랜드', '시디즈(국산)'],
         ['형태', '사무용 의자'],
@@ -1684,7 +1684,7 @@
       price: 265000,
       listPrice: 405000,
       priceSource: '쿠팡',
-      checkedAt: '2026-12-12',
+      checkedAt: '2026-12-13',
       specs: [
         ['브랜드', '듀오백(국산)'],
         ['모델명', 'D2500G-DASW'],
