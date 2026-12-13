@@ -50,14 +50,14 @@
     }
   }, true);
 })();
-/* === v2 enhancements (2026-12-13) === */
+/* === v2 enhancements (2026-12-13b) === */
 (function () {
   'use strict';
 
   /* 1) utm 파라미터: 들어온 경로를 세션 동안 유지한다. */
   var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-  var search = window.location.search || '';
   var utm = {};
+  var search = window.location.search || '';
   if (search) {
     var q = search.replace(/^\?/, '').split('&');
     for (var i = 0; i < q.length; i++) {
@@ -77,19 +77,20 @@
 
   function withUtm(href) {
     var keys = Object.keys(utm);
-    if (!keys.length || !href) return href;
+    if (!keys.length || !href || href.charAt(0) === '#') return href;
     var add = keys.map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(utm[k]); }).join('&');
     return href + (href.indexOf('?') === -1 ? '?' : '&') + add;
   }
 
-  /* 가이드 등 같은 사이트 .html 이동에도 utm 을 붙여 둔다. */
+  /* 가이드 등 같은 사이트 .html 이동에도 utm 을 붙인다(한 번만). */
   function tagInternal() {
     var links = document.querySelectorAll('a[href$=".html"], a[href*=".html?"]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       if (a.getAttribute('data-utm') === '1') continue;
-      if (/^https?:/i.test(a.getAttribute('href')) && a.host !== window.location.host) continue;
-      a.setAttribute('href', withUtm(a.getAttribute('href')));
+      var href = a.getAttribute('href') || '';
+      if (/^https?:/i.test(href) && a.host !== window.location.host) continue;
+      a.setAttribute('href', withUtm(href));
       a.setAttribute('data-utm', '1');
     }
   }
@@ -110,7 +111,8 @@
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       if (a.getAttribute('data-product-id')) continue;
-      var p = byHref[a.getAttribute('href') || ''] || byHref[(a.getAttribute('href') || '').split('?')[0]];
+      var href = a.getAttribute('href') || '';
+      var p = byHref[href] || byHref[href.split('?')[0]];
       if (p) {
         a.setAttribute('data-product-id', p.id);
         if (!a.getAttribute('data-item-id')) {
@@ -124,39 +126,54 @@
 
   /* 3) 상품 상세(모달)가 열려 있으면 화면 하단에 '쿠팡에서 보기' 고정 */
   var bar = null;
+
   function ensureBar() {
     if (bar) return bar;
     bar = document.createElement('div');
     bar.className = 'v2-buybar';
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', '쿠팡에서 보기');
-    bar.innerHTML = '<span class="v2-buybar-t"></span><a class="v2-buybar-a" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 보기</a>';
+    bar.innerHTML = '<span class="v2-buybar-t"></span><a class="v2-buybar-a" target="_blank" rel="sponsored noopener noreferrer" data-v2-share="1">쿠팡에서 보기</a>';
     document.body.appendChild(bar);
     return bar;
   }
 
+  function setIf(el, name, val) {
+    if (val === null || val === undefined) return;
+    if (el.getAttribute(name) !== String(val)) el.setAttribute(name, String(val));
+  }
+
   function syncBar() {
     var modal = document.getElementById('modal');
-    if (!modal || modal.hasAttribute('hidden')) {
-      if (bar) bar.classList.remove('on');
-      return;
-    }
-    var link = modal.querySelector('a[href*="link.coupang.com"]');
+    var link = modal && !modal.hasAttribute('hidden') ? modal.querySelector('a[href*="link.coupang.com"]') : null;
     if (!link) {
-      if (bar) bar.classList.remove('on');
+      if (bar && bar.className.indexOf(' on') !== -1) bar.className = 'v2-buybar';
       return;
     }
     var b = ensureBar();
     var a = b.querySelector('.v2-buybar-a');
-    a.href = link.getAttribute('href');
+    var href = link.getAttribute('href') || '';
+    if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     var pid = link.getAttribute('data-product-id') || link.getAttribute('data-item-id') || '';
-    if (pid) a.setAttribute('data-product-id', pid);
-    if (link.getAttribute('data-item-id')) a.setAttribute('data-item-id', link.getAttribute('data-item-id'));
-    if (link.getAttribute('data-item-name')) a.setAttribute('data-item-name', link.getAttribute('data-item-name'));
-    if (link.getAttribute('data-category')) a.setAttribute('data-category', link.getAttribute('data-category'));
+    setIf(a, 'data-product-id', pid);
+    setIf(a, 'data-item-id', link.getAttribute('data-item-id'));
+    setIf(a, 'data-item-name', link.getAttribute('data-item-name'));
+    setIf(a, 'data-category', link.getAttribute('data-category'));
     var title = modal.querySelector('.pm-title, .modal-title, h3');
-    b.querySelector('.v2-buybar-t').textContent = title ? title.textContent.trim().slice(0, 18) : '';
-    b.classList.add('on');
+    var t = title ? title.textContent.trim().slice(0, 18) : '';
+    var tEl = b.querySelector('.v2-buybar-t');
+    if (tEl.textContent !== t) tEl.textContent = t;
+    if (b.className.indexOf(' on') === -1) b.className = 'v2-buybar on';
+  }
+
+  /* DOM 변화는 rAF 로 한 번만 처리한다(속성 변경은 감시하지 않아 루프가 없다). */
+  var scheduled = false;
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    var run = function () { scheduled = false; tagCoupang(); syncBar(); };
+    if (window.requestAnimationFrame) window.requestAnimationFrame(run);
+    else window.setTimeout(run, 16);
   }
 
   function boot() {
@@ -164,14 +181,16 @@
     tagCoupang();
     tagInternal();
     syncBar();
-    var mo = new MutationObserver(function () {
-      tagCoupang();
-      syncBar();
-    });
-    mo.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'class'] });
+    var modal = document.getElementById('modal');
+    if (window.MutationObserver) {
+      var mo = new MutationObserver(schedule);
+      mo.observe(document.body, { childList: true, subtree: true });
+      if (modal) mo.observe(modal, { attributes: true, attributeFilter: ['hidden', 'class'] });
+    }
+    window.addEventListener('hashchange', schedule);
+    document.addEventListener('click', function () { window.setTimeout(schedule, 60); }, true);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
-
