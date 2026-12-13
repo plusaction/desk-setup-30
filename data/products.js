@@ -651,14 +651,13 @@
       checkedAt: '2026-12-13',
       specs: [
         ['용량', '1TB'],
-        ['인터페이스', 'USB 3.2 Gen2 (Type-C)'],
-        ['속도', '읽기 최대 800MB/s'],
+        ['인터페이스', 'USB-C (USB 3.2 Gen2)'],
         ['보증', '3년 제한 보증'],
         ['용도', '문서·사진·프로젝트 백업']
       ],
       reasons: '노트북이나 맥미니에 붙여 쓰는 1TB 휴대용 SSD입니다. 내장 4TB 모델이 190만원을 넘는 상황에서, 1TB면 작업 파일과 사진을 들고 다니기 충분하고 비용 부담이 훨씬 적습니다.',
       checkpoints: [
-        '최대 800MB/s는 USB 3.2 Gen2 포트에서 나옵니다. 구형 USB-A 포트에서는 훨씬 느립니다.',
+        'USB-C 포트에 바로 꽂아 쓰는 방식입니다. 구형 USB-A만 있는 PC에서는 변환 어댑터가 필요합니다.',
         '4K 영상 원본을 통째로 옮기는 용도라면 1TB는 금방 찹니다.',
         '정품·병행 가격 차이와 보증 조건을 확인하세요.'
       ],
@@ -667,7 +666,7 @@
       image: 'images/sandisk-e30-1tb.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jrU3q5wkMe',
       searchQuery: '샌디스크 Portable SSD E30, 1TB, SDSSDE30',
-      drawback: '1TB라 영상 원본을 수 TB씩 쌓는 용도에는 부족하고, 최고 속도는 USB 3.2 Gen2 포트가 있어야 나옵니다.',
+      drawback: '1TB라 영상 원본을 수 TB씩 쌓는 용도에는 부족하고, 최고 속도를 내려면 USB-C 포트가 필요합니다.',
       notFor: '영상 원본을 수 TB씩 보관하려는 분, 내장 NVMe급 속도를 원하는 분'
     },
 
