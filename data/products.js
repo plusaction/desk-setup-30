@@ -157,7 +157,7 @@
         '쿠팡은 색상·재고별 가격 차이가 큽니다. 실버·스타라이트를 같이 비교하세요.'
       ],
       tags: ['맥북에어', 'M5', '15인치', '휴대', 'macOS'],
-      pair: ['caldigit-ts4', 'studio-display-2026'],
+      pair: ['belkin-wiz052-3in1', 'studio-display-2026'],
       image: 'images/macbook-air-15-m5.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYQeEhZkG',
       searchQuery: 'Apple 맥북 에어 15 M5 16GB 512GB',
@@ -339,7 +339,7 @@
         '무결점·불량 교환 조건을 판매처별로 확인하세요.'
       ],
       tags: ['델', '4K', '120Hz', '썬더볼트', 'IPS Black'],
-      pair: ['caldigit-ts4', 'ergotron-hx'],
+      pair: ['belkin-wiz052-3in1', 'ergotron-hx'],
       image: 'images/dell-u3225qe.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkYWdQFu7E',
       searchQuery: '델 울트라샤프 U3225QE',
@@ -494,40 +494,39 @@
       notFor: 'M4 이하 맥에서 80Gbps를 기대하는 분, 예산이 60만원 이하인 분'
     },
     {
-      id: 'caldigit-ts4',
+      id: 'belkin-wiz052-3in1',
       icon: 'i-dock',
       rank: 14,
       cat: 'dock',
-      brand: 'CalDigit',
-      name: '칼디짓 TS4 썬더볼트4 도킹스테이션 (18포트)',
-      short: '칼디짓 TS4',
-      summary: '아직 TB5가 필요 없다면 이쪽',
-      price: 599000,
-      listPrice: null,
+      brand: 'Belkin',
+      name: '벨킨 울트라차지 3in1 Qi2 25W 모듈형 무선 충전 독 (WIZ052krSA, 샌드)',
+      short: '벨킨 울트라차지 3in1 25W',
+      summary: '폰·워치·이어폰을 한 자리에, Qi2 25W',
+      price: 59500,
+      listPrice: 94900,
       priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
-        ['포트', '18개'],
-        ['썬더볼트', 'TB4 3개 (40Gbps)'],
-        ['충전', '노트북 98W'],
-        ['네트워크', '2.5GbE'],
-        ['카드', 'SD·microSD'],
-        ['출력', '8K·6K 디스플레이']
+        ['구성', '폰 · 애플워치 · 이어폰 3in1'],
+        ['충전', 'Qi2 25W (폰)'],
+        ['형태', '스탠드형 독'],
+        ['색상', '샌드'],
+        ['품번', 'WIZ052krSA']
       ],
-      reasons: 'TB5 독이 70만원일 때, 40Gbps면 충분한 구성이라면 10만원을 아끼는 선택입니다. 포트 수는 오히려 TS4가 더 많아(18개) USB-A 주변기기가 많은 책상에 유리합니다.',
+      reasons: '책상 위에서 아이폰은 세워 두고, 애플워치와 에어팟은 옆 모듈에 올려 두는 3in1 독입니다. 케이블 세 개를 꽂았다 뺐다 하지 않아도 되고, Qi2 25W 규격이라 최신 아이폰에서 무선 충전 속도도 빠른 편입니다.',
       checkpoints: [
-        '98W 충전입니다. 16인치 맥북 프로를 최대 속도로 충전하려면 부족합니다.',
-        '포트 수만 보고 고르면 안 됩니다. 4K 60Hz 듀얼 출력 조합을 확인하세요.',
-        '중고·병행이 많은 모델입니다. 정품 박스·보증서를 확인하세요.',
-        '발열이 있습니다. 세로형이라 통풍되는 자리에 두세요.'
+        '25W는 Qi2를 지원하는 기기에서만 나옵니다. 기기별 지원 여부를 확인하세요.',
+        '워치 충전 모듈은 애플워치 전용입니다. 갤럭시 워치는 별도 충전기가 필요합니다.',
+        '케이스를 끼우면 두께에 따라 자력이 약해질 수 있습니다.',
+        '구성은 본체와 케이블까지입니다. 25W 고속 충전에는 30W 이상 USB-C 어댑터가 따로 필요합니다.'
       ],
-      tags: ['도킹스테이션', '썬더볼트4', '칼디짓', '18포트'],
+      tags: ['무선충전', '맥세이프', 'Qi2', '3in1', '벨킨'],
       pair: ['dell-u3225qe', 'samsung-t9-4tb'],
-      image: 'images/caldigit-ts4.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jkY1Cfoy1Q',
-      searchQuery: '칼디짓 TS4 썬더볼트4 도킹스테이션',
-      drawback: '98W 충전이라 16인치 맥북 프로를 최대 속도로 충전하기에는 부족합니다.',
-      notFor: '최신 TB5 기기와 140W 충전이 필요한 분'
+      image: 'images/belkin-wiz052-3in1.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jrUV5u0IvI',
+      searchQuery: '벨킨 울트라차지 3in1 Qi2 25W 모듈형 무선 충전 독 WIZ052krSA',
+      drawback: '기기별 고속 규격을 타서 25W를 받지 못하는 기기도 있고, 3in1이라 책상 위 자리를 제법 차지합니다.',
+      notFor: '5만원 이하 충전기를 찾는 분, 갤럭시 워치까지 한 번에 충전하려는 분'
     },
     {
       id: 'ugreen-revodok-max-213',
@@ -594,7 +593,7 @@
         '소음 20.5dB. 침실 책상이면 두는 위치를 고민하세요.'
       ],
       tags: ['NAS', '시놀로지', '백업', '2.5GbE', '저장장치'],
-      pair: ['samsung-9100-pro-4tb', 'samsung-t9-4tb'],
+      pair: ['sandisk-e30-1tb', 'samsung-t9-4tb'],
       image: 'images/synology-ds925plus.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY3gb6N6y',
       searchQuery: '시놀로지 DS925+ 4베이 NAS',
@@ -630,7 +629,7 @@
         '정품(국내)과 병행 가격 차이를 확인하세요. 5년 보증은 정품 기준입니다.'
       ],
       tags: ['외장SSD', '삼성', '4TB', 'USB3.2', '영상'],
-      pair: ['samsung-9100-pro-4tb', 'caldigit-ts5'],
+      pair: ['sandisk-e30-1tb', 'caldigit-ts5'],
       image: 'images/samsung-t9-4tb.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jkY4k72jLN',
       searchQuery: '삼성 포터블 SSD T9 4TB MU-PG4T0B',
@@ -638,40 +637,38 @@
       notFor: '맥에서 2,000MB/s를 기대하는 분, 2TB면 충분한 분'
     },
     {
-      id: 'samsung-9100-pro-4tb',
+      id: 'sandisk-e30-1tb',
       icon: 'i-drive',
       rank: 18,
       cat: 'dock',
-      brand: '삼성전자',
-      name: '삼성 9100 PRO NVMe SSD 4TB (MZ-VAP4T0BW)',
-      short: '삼성 9100 PRO 4TB',
-      summary: 'PCIe 5.0, 14,800MB/s 내장 4TB',
-      price: 1905600,
-      listPrice: 1985000,
+      brand: 'SanDisk',
+      name: '샌디스크 포터블 SSD E30 1TB (SDSSDE30)',
+      short: '샌디스크 E30 1TB',
+      summary: '1TB 휴대용 SSD, 20만원대',
+      price: 215400,
+      listPrice: 299000,
       priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
-        ['인터페이스', 'PCIe 5.0 x4'],
-        ['용량', '4TB TLC'],
-        ['속도', '읽기 14,800 / 쓰기 13,400MB/s'],
-        ['DRAM', '4GB'],
-        ['내구성', 'TBW 2,400TB'],
-        ['보증', '5년']
+        ['용량', '1TB'],
+        ['인터페이스', 'USB 3.2 Gen2 (Type-C)'],
+        ['속도', '읽기 최대 800MB/s'],
+        ['보증', '3년 제한 보증'],
+        ['용도', '문서·사진·프로젝트 백업']
       ],
-      reasons: '맥미니·미니PC·데스크톱의 내부 저장을 한 번에 4TB로 만듭니다. PCIe 5.0이라 대용량 프로젝트 로딩이 체감으로 빠르고, TBW 2,400이라 영상 작업도 버팁니다.',
+      reasons: '노트북이나 맥미니에 붙여 쓰는 1TB 휴대용 SSD입니다. 내장 4TB 모델이 190만원을 넘는 상황에서, 1TB면 작업 파일과 사진을 들고 다니기 충분하고 비용 부담이 훨씬 적습니다.',
       checkpoints: [
-        'PCIe 5.0 슬롯과 방열판이 필요합니다. 노트북은 발열로 속도가 떨어질 수 있습니다.',
-        '맥은 내장 SSD 교체가 불가능합니다. 이 제품은 윈도우·리눅스 PC/PS5용입니다.',
-        '방열판 포함·미포함 모델을 구분하세요.',
-        '정품과 병행 가격 차가 큽니다(150만원대 후반 vs 190만원). AS 조건을 확인하세요.'
+        '최대 800MB/s는 USB 3.2 Gen2 포트에서 나옵니다. 구형 USB-A 포트에서는 훨씬 느립니다.',
+        '4K 영상 원본을 통째로 옮기는 용도라면 1TB는 금방 찹니다.',
+        '정품·병행 가격 차이와 보증 조건을 확인하세요.'
       ],
-      tags: ['NVMe', 'SSD', 'PCIe5', '삼성', '4TB'],
-      pair: ['mac-mini-m6', 'synology-ds925plus'],
-      image: 'images/samsung-9100-pro-4tb.jpg',
-      affiliateUrl: 'https://link.coupang.com/a/jkY5hZEsvc',
-      searchQuery: '삼성 9100 PRO 4TB MZ-VAP4T0BW',
-      drawback: 'PCIe 5.0 슬롯과 방열판이 필요하고, 맥에는 장착할 수 없습니다.',
-      notFor: '맥북·맥미니 사용자, 방열판이 없는 얇은 노트북'
+      tags: ['외장SSD', '샌디스크', '1TB', 'USB3.2', '백업'],
+      pair: ['sandisk-e30-1tb', 'caldigit-ts5'],
+      image: 'images/sandisk-e30-1tb.jpg',
+      affiliateUrl: 'https://link.coupang.com/a/jrU3q5wkMe',
+      searchQuery: '샌디스크 Portable SSD E30, 1TB, SDSSDE30',
+      drawback: '1TB라 영상 원본을 수 TB씩 쌓는 용도에는 부족하고, 최고 속도는 USB 3.2 Gen2 포트가 있어야 나옵니다.',
+      notFor: '영상 원본을 수 TB씩 보관하려는 분, 내장 NVMe급 속도를 원하는 분'
     },
 
     /* ── 키보드·마우스 ───────────────────────────────────────── */
@@ -1400,7 +1397,7 @@
       reasons: '도크에 NVMe SSD 슬롯을 넣은 13포트 TB5 독입니다. 외장 SSD를 따로 두지 않고 도크 안에 장착해 쓰면 책상 위 케이블이 하나 줄고, 120Gbps 대역폭을 화면과 저장장치가 나눠 씁니다. 699,000원에서 19만원 할인된 가격입니다.',
       checkpoints: ['SSD는 별매입니다. 2280 규격 NVMe인지 확인하세요.', '13포트 구성은 판매처 상품 페이지에서 포트별 규격을 확인하세요.', '유럽향 모델(EU)이라 전원 어댑터 플러그가 다를 수 있습니다. 국내용 어댑터 포함 여부를 확인하세요.'],
       tags: ['사테치', '썬더볼트5', 'SSD인클로저', '13in1', '도킹스테이션'],
-      pair: ['macbook-pro-14-m6', 'samsung-9100-pro-4tb'],
+      pair: ['macbook-pro-14-m6', 'sandisk-e30-1tb'],
       image: 'images/satechi-tb5-13in1.jpg',
       affiliateUrl: 'https://link.coupang.com/a/jnQ6fgbXuS',
       searchQuery: '사테치 13in1 썬더볼트5독 SSD',
