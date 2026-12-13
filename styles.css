@@ -873,3 +873,28 @@ s { text-decoration-thickness: 1px; }
 @media (min-width: 900px) {
   .modal-panel:has(.cmp-wrap) { max-width: 960px; }
 }
+/* === v2: 비교표 쿠팡 버튼 · 모달 하단 고정 바 (2026-12-13) === */
+.g-buy{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0 10px;
+  border-radius:999px;background:var(--accent,#0c6b57);color:#fff;font-size:11.5px;font-weight:700;white-space:nowrap}
+.g-buy:active{opacity:.85}
+.glance-table td[data-label="바로 보기"]{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.v2-buybar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;align-items:center;gap:8px;
+  padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:rgba(18,26,24,.96);color:#fff;
+  box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+.v2-buybar.on{display:flex}
+.v2-buybar-t{flex:1;min-width:0;font-size:12px;font-weight:600;color:#e7eeeb;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v2-buybar-a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 16px;
+  border-radius:999px;background:#fff;color:#121a18;font-size:13px;font-weight:800}
+@media(min-width:760px){.v2-buybar{display:none!important}}
+/* 상황별 추천 3개: 카드 전체는 상세로, 오른쪽 '쿠팡'은 바로 판매 페이지로 */
+.p3{grid-template-columns:minmax(0,1fr) auto!important;column-gap:6px!important;padding:3px 8px 3px 0!important}
+.p3 .p3-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:8px;align-items:center;
+  width:100%;padding:4px 2px 4px 10px;background:transparent;border:0;text-align:left;font:inherit;color:inherit}
+.p3 .p3-buy{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0 11px;
+  border-radius:999px;background:var(--accent,#0c6b57);color:#fff;font-size:11.5px;font-weight:800;white-space:nowrap}
+/* 모바일 비교표: '바로 보기'와 '쿠팡' 버튼을 위아래로 */
+@media(max-width:759px){
+  .glance-table td[data-label="바로 보기"]{flex-direction:column;align-items:stretch;gap:4px}
+  .glance-table .g-go,.glance-table .g-buy{justify-content:center;min-height:26px;font-size:10.5px;padding:0 8px}
+}

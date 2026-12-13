@@ -31,7 +31,7 @@
       summary: '영상 편집·로컬 모델까지 한 대로 끝내는 14인치',
       price: 3970000,
       listPrice: null,
-      priceSource: 'Apple 공식 스토어',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩', 'M6 12코어 CPU · 12코어 GPU'],
@@ -67,7 +67,7 @@
       summary: '게임·3D·CUDA까지 책상에서 끝내는 14인치',
       price: 4646000,
       listPrice: null,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['CPU', 'AMD 라이젠AI 9 HX 370 (12코어)'],
@@ -103,7 +103,7 @@
       summary: '필기·터치가 필요한 16인치 2in1',
       price: 2649000,
       listPrice: null,
-      priceSource: '삼성전자 공식 판매점',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
@@ -139,7 +139,7 @@
       summary: '들고 다니는 15인치, 팬 없이 조용한 작업',
       price: 2191840,
       listPrice: 2490000,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩', 'M5 10코어 CPU · 10코어 GPU'],
@@ -175,7 +175,7 @@
       summary: '모니터 뒤에 숨는 책상용 미니 PC',
       price: 1728660,
       listPrice: 1839000,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩', 'M6 12코어 CPU · 12코어 GPU'],
@@ -211,7 +211,7 @@
       summary: '1.2kg대 16인치 사무용',
       price: 1811000,
       listPrice: 1850000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['CPU', '인텔 코어 울트라5'],
@@ -249,7 +249,7 @@
       summary: '맥과 한 몸처럼 쓰는 27인치 5K',
       price: 2999000,
       listPrice: null,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치 5120×2880 (5K)'],
@@ -285,7 +285,7 @@
       summary: '4K 240Hz와 FHD 480Hz를 오가는 OLED',
       price: 1990000,
       listPrice: 2210000,
-      priceSource: 'LG전자 공식몰(혜택가)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치 3840×2160 OLED'],
@@ -321,7 +321,7 @@
       summary: '모니터가 곧 도킹스테이션인 32인치',
       price: 1299000,
       listPrice: 1495000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '31.5인치 3840×2160 IPS Black'],
@@ -357,7 +357,7 @@
       summary: '색 정확도와 KVM까지 챙긴 디자이너 모니터',
       price: 1690000,
       listPrice: 1990000,
-      priceSource: '벤큐 공식 판매점',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치 3840×2160 IPS Black'],
@@ -393,7 +393,7 @@
       summary: '한 화면에 창 세 개, 34인치 QD-OLED',
       price: 1299000,
       listPrice: 1389000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '34인치 3440×1440 QD-OLED (평면, 21:9)'],
@@ -431,7 +431,7 @@
       summary: '19kg까지 버티는 초고중량 모니터암',
       price: 394000,
       listPrice: 552000,
-      priceSource: '오늘의집',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['지원', '최대 49인치, 9.1~19.1kg'],
@@ -468,7 +468,7 @@
       summary: '맥북 프로 140W 충전까지 되는 TB5 독',
       price: 699000,
       listPrice: 729000,
-      priceSource: 'SSG',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['포트', '15개'],
@@ -504,7 +504,7 @@
       summary: '아직 TB5가 필요 없다면 이쪽',
       price: 599000,
       listPrice: null,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['포트', '18개'],
@@ -540,7 +540,7 @@
       summary: '4K 듀얼·2.5G 랜·90W 충전을 한 번에',
       price: 419986,
       listPrice: null,
-      priceSource: '유그린 공식몰',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['포트', '13개'],
@@ -576,7 +576,7 @@
       summary: '책상 옆 사진·영상·백업 서버',
       price: 1246000,
       listPrice: null,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['베이', '4베이 (DX525로 9베이 확장)'],
@@ -612,7 +612,7 @@
       summary: '2,000MB/s, 주머니에 들어가는 4TB',
       price: 1413610,
       listPrice: 1635000,
-      priceSource: '에누리 가격비교(최저가)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['용량', '4TB'],
@@ -648,7 +648,7 @@
       summary: 'PCIe 5.0, 14,800MB/s 내장 4TB',
       price: 1905600,
       listPrice: 1985000,
-      priceSource: 'SSG(정품)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['인터페이스', 'PCIe 5.0 x4'],
@@ -686,7 +686,7 @@
       summary: 'OLED 창과 노브가 달린 75% 기계식',
       price: 439000,
       listPrice: null,
-      priceSource: '에누리 가격비교',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '83키 75%'],
@@ -722,7 +722,7 @@
       summary: '다이얼·매크로키 달린 풀배열',
       price: 349000,
       listPrice: null,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '풀배열 109키'],
@@ -758,7 +758,7 @@
       summary: '손목이 편한 앨리스 배열 커스텀',
       price: 269000,
       listPrice: 325000,
-      priceSource: '키크론 공식몰',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '앨리스(Alice) 배열'],
@@ -794,7 +794,7 @@
       summary: '포토샵·프리미어 단축키를 손끝에',
       price: 301390,
       listPrice: null,
-      priceSource: '다나와 가격비교(최저가)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['조작', 'LCD 버튼 9개 + 다이얼'],
@@ -829,7 +829,7 @@
       summary: '맥 잠금해제·결제를 키 하나로',
       price: 249000,
       listPrice: null,
-      priceSource: 'Apple 공식 스토어',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '110키 풀배열'],
@@ -865,7 +865,7 @@
       summary: '60g, 8,000Hz 무선 게이밍 마우스',
       price: 144000,
       listPrice: null,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['무게', '60g'],
@@ -903,7 +903,7 @@
       summary: '12년 쓰는 메쉬 의자의 기준',
       price: 2278000,
       listPrice: null,
-      priceSource: '신세계백화점(허먼밀러 공식딜러)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['등판', '8Z 펠리클 메쉬'],
@@ -939,7 +939,7 @@
       summary: '등판이 척추를 따라 휘는 의자',
       price: 1567500,
       listPrice: null,
-      priceSource: '프론티어코리아(공식몰)',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['등판', 'LiveBack'],
@@ -975,7 +975,7 @@
       summary: '책상 위 돌비 애트모스 스피커',
       price: 706500,
       listPrice: 942000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['드라이버', '트위터 3 + 우퍼 3'],
@@ -1011,7 +1011,7 @@
       summary: '63.5~128.5cm, 180kg 듀얼모터',
       price: 659000,
       listPrice: 959000,
-      priceSource: '한샘몰',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['모터', '듀얼모터'],
@@ -1047,7 +1047,7 @@
       summary: '오래 듣는 오픈형 레퍼런스',
       price: 525300,
       listPrice: 799000,
-      priceSource: '젠하이저 공식몰',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['형태', '오픈형 오버이어'],
@@ -1083,7 +1083,7 @@
       summary: '모니터 위 조명, 반사 없이 책상만 밝게',
       price: 279000,
       listPrice: null,
-      priceSource: '벤큐 공식몰',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['형식', '모니터 조명'],
@@ -1119,7 +1119,7 @@
       summary: '2026년형 14인치 터치 노트북',
       price: 2890000,
       listPrice: 3275000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩셋', '인텔 코어 Ultra5 (팬서레이크)'],
@@ -1149,7 +1149,7 @@
       summary: '팬 없이 조용한 13인치 맥',
       price: 1203500,
       listPrice: 1390000,
-      priceSource: '쿠팡 로켓배송',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩', 'Apple A18 Pro'],
@@ -1179,7 +1179,7 @@
       summary: '15.6인치 16GB 실사용 구성',
       price: 1233990,
       listPrice: 1233990,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['칩셋', '인텔 코어 Ultra5'],
@@ -1209,7 +1209,7 @@
       summary: '32GB·1TB 비즈니스 16인치',
       price: 1998570,
       listPrice: 2219000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['CPU', 'AMD 라이젠7 8000 시리즈'],
@@ -1239,7 +1239,7 @@
       summary: '4K 올레드 32인치, 방문설치 포함',
       price: 1418310,
       listPrice: 1890000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '31.5형(79.9cm) 4K UHD'],
@@ -1269,7 +1269,7 @@
       summary: '500Hz QHD 올레드 27인치',
       price: 1019000,
       listPrice: 1290000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치(67.8cm) QHD'],
@@ -1298,7 +1298,7 @@
       summary: '4K QD-OLED 240Hz 32인치',
       price: 1499000,
       listPrice: 1499000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '32인치(81cm) 4K UHD'],
@@ -1327,7 +1327,7 @@
       summary: '스피커 내장 QHD 올레드 27인치',
       price: 790000,
       listPrice: 845000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['화면', '27인치(69cm) QHD'],
@@ -1357,7 +1357,7 @@
       summary: 'TS5 상위 구성, 썬더볼트5 독',
       price: 899000,
       listPrice: 899000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5'],
@@ -1377,6 +1377,8 @@
     },
     {
       id: 'satechi-tb5-13in1',
+      slug: 'satechi-st-dt5ces',
+      aliases: ['satechi-tb5-13in1'],
       icon: 'i-dock',
       rank: 40,
       cat: 'dock',
@@ -1386,7 +1388,7 @@
       summary: 'SSD 슬롯까지 있는 TB5 독',
       price: 509000,
       listPrice: 699000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5 (120Gbps)'],
@@ -1416,7 +1418,7 @@
       summary: '14포트 TB5 독, 41만원대',
       price: 417680,
       listPrice: 539710,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['규격', '썬더볼트5 (120Gbps)'],
@@ -1445,7 +1447,7 @@
       summary: '맥미니 밑에 붙는 11포트 허브',
       price: 199000,
       listPrice: 199000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['대응', '맥미니 M4·M5·M6'],
@@ -1474,7 +1476,7 @@
       summary: '사무용 마우스의 새 기준',
       price: 123700,
       listPrice: 145000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['연결', '무선(로지볼트·블루투스)'],
@@ -1503,7 +1505,7 @@
       summary: '65% 자기축 무선 기계식',
       price: 189000,
       listPrice: 225000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '65% (텐키리스)'],
@@ -1533,7 +1535,7 @@
       summary: '8K 폴링 자기축 75% 유선',
       price: 89000,
       listPrice: 119000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '75%'],
@@ -1563,7 +1565,7 @@
       summary: '7만원 자기축 입문',
       price: 69910,
       listPrice: 97700,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['배열', '68키'],
@@ -1593,7 +1595,7 @@
       summary: '조명 일체형 1600 모션데스크',
       price: 809000,
       listPrice: 1013000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['상판', '1600mm(모던아카시아)'],
@@ -1623,7 +1625,7 @@
       summary: '25만원대 듀얼모터 원목 책상',
       price: 258000,
       listPrice: 308000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['상판', '원목(내추럴)'],
@@ -1653,7 +1655,7 @@
       summary: '국산 사무의자 27만원대',
       price: 278100,
       listPrice: 329000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['브랜드', '시디즈(국산)'],
@@ -1683,7 +1685,7 @@
       summary: '40만원대 정가의 국산 의자',
       price: 265000,
       listPrice: 405000,
-      priceSource: '쿠팡',
+      priceSource: '쿠팡 판매가 · 2026-12-13 확인',
       checkedAt: '2026-12-13',
       specs: [
         ['브랜드', '듀오백(국산)'],

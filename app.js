@@ -22,6 +22,12 @@
     ].join(' '));
   });
 
+  /* v2: slug·aliases 로도 #p= 딥링크가 열리게 (기존 주소 유지) */
+  PRODUCTS.forEach(function (p) {
+    if (p.slug && !byId[p.slug]) byId[p.slug] = p;
+    (p.aliases || []).forEach(function (a) { if (!byId[a]) byId[a] = p; });
+  });
+
   var state = {
     cat: 'all',
     price: 'all',
@@ -72,7 +78,7 @@
   }
   /* GA4 coupang_click 이벤트가 읽는 값들 (analytics.js) */
   function itemAttrs(p) {
-    return 'data-item-id="' + esc(p.id) + '" data-item-name="' + esc(p.short) + '" data-category="' + esc(p._cat.name) + '"';
+    return 'data-item-id="' + esc(p.id) + '" data-product-id=\"' + esc(p.id) + '\" data-item-name="' + esc(p.short) + '" data-category="' + esc(p._cat.name) + '"';
   }
   function catName(id) {
     var c = CATS.filter(function (x) { return x.id === id; })[0];
