@@ -24,11 +24,20 @@
     var itemName = pick(a, 'data-item-name') || pick(card, 'data-item-name');
     var category = pick(a, 'data-category') || pick(card, 'data-category');
 
-    window.gtag('event', 'coupang_click', {
+    var ev = {
       item_id: itemId,
       item_name: itemName,
       category: category
-    });
+    };
+    /* v2: 상품 id와 유입 경로를 함께 보낸다(상품별 클릭 구분) */
+    var pid = pick(a, 'data-product-id') || pick(card, 'data-product-id');
+    if (pid) ev.product_id = pid;
+    var u = window.__utm || {};
+    if (u.utm_source) ev.utm_source = u.utm_source;
+    if (u.utm_medium) ev.utm_medium = u.utm_medium;
+    if (u.utm_campaign) ev.utm_campaign = u.utm_campaign;
+    if (u.utm_content) ev.utm_content = u.utm_content;
+    window.gtag('event', 'coupang_click', ev);
   }, true);
 
   /* 비교표·질문 카드 선택 (guide_pick) — data-jump 버튼과 질문 카드 열기 */
