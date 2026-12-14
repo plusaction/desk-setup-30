@@ -898,3 +898,83 @@ s { text-decoration-thickness: 1px; }
   .glance-table td[data-label="바로 보기"]{flex-direction:column;align-items:stretch;gap:4px}
   .glance-table .g-go,.glance-table .g-buy{justify-content:center;min-height:26px;font-size:10.5px;padding:0 8px}
 }
+/* ══ POLISH-2026-12-14 START ══
+/* ══════════════════════════════════════════════════════════════════════
+   2026-12-14 PC·모바일 레이아웃 / UI·UX 정비
+   ① 상황별 추천 3개 정리  ② PC 칩 줄바꿈(잘림 방지)  ③ 흐린·작은 글씨 시인성
+   ══════════════════════════════════════════════════════════════════════ */
+/* ① 상황별 추천 3개 — 배지·제목·가격·버튼이 서로 겹치지 않게 3행 그리드로 정리.
+      제목은 카드 폭 전체를 쓰고 keep-all 로 단어 중간에서 끊기지 않는다. */
+.p3 { grid-template-columns: minmax(0,1fr) auto !important; grid-template-areas: "main buy" !important;
+      align-items: end !important; column-gap: 8px !important; }
+.p3 .p3-in { grid-area: main !important; display: grid !important;
+      grid-template-columns: minmax(0,1fr) auto !important;
+      grid-template-areas: "badge badge" "title title" "price go" !important;
+      align-items: center !important; column-gap: 8px !important; row-gap: 2px !important; padding: 0 !important; }
+.p3 .p3-b { grid-area: badge !important; justify-self: start !important; margin-bottom: 3px;
+      font-size: 11px !important; line-height: 1.3 !important; padding: 3px 8px !important; }
+.p3 .p3-c { display: contents !important; }
+.p3 .p3-t { grid-area: title !important; font-size: 13px !important; line-height: 1.34 !important;
+      word-break: keep-all; overflow-wrap: anywhere; }
+.p3 .p3-p { grid-area: price !important; font-size: 11.5px !important; line-height: 1.3 !important;
+      font-weight: 700 !important; white-space: nowrap; }
+.p3 .p3-go { grid-area: go !important; justify-self: end !important; font-size: 11.5px !important;
+      white-space: nowrap; }
+.p3 .p3-buy { grid-area: buy !important; align-self: end !important; height: 30px; }
+
+/* ② PC에서는 분류·가격 칩을 한 줄에 밀어넣지 않고 줄바꿈 — 마지막 칩이 잘리지 않는다 */
+@media (min-width: 760px) {
+  .chip-row, .season-chips { flex-wrap: wrap; overflow: visible; row-gap: 6px; }
+  .p3 { padding: 11px 12px !important; }
+  .p3-list { gap: 10px; }
+}
+
+:root { --sub: #606675; --sub-2: #606675; }
+.card-price s, .pm-price s, .m-price s { color: var(--sub-2); }
+.brief-line, .pick3-hint, .trust-method, .trust-disc, .trust-list li,
+.g-n, .gfold-x, .allcat-meta, .allcat-item a, .count, .empty, .empty-s,
+.allcat-rank, .allcat-n, .cmpg-meta, .guide-meta, .gm-meta,
+.pm-price-meta, .pm-price s, .pm-specs dt, .m-specs th { color: var(--sub-2); }
+.card-cat, .card-pros-lb, .rank { color: #a1560b; }
+/* 모바일 헤더: 메뉴가 좁은 폭에서 한 글자씩 꺾여 두 줄이 되며 히어로를 덮던 문제 */
+@media (max-width: 759px) {
+  .head-in { height: auto; min-height: 56px; flex-wrap: wrap; gap: 2px 8px; padding-top: 6px; padding-bottom: 6px; }
+  .logo { flex: 0 0 auto; min-width: 0; }
+  .logo-text { font-size: 13.5px; white-space: nowrap; }
+  /* 메뉴는 한 줄을 유지하고, 자리가 모자라면 헤더 안에서 다음 줄로 내려간다(글자 꺾임·잘림 없음) */
+  .head-nav { flex: 0 1 auto; min-width: 0; flex-wrap: nowrap; gap: 0; }
+  .head-nav a { flex: none; white-space: nowrap; font-size: 11.5px; padding: 7px 6px; }
+}
+
+/* 모바일: 상세 안의 '가이드 보기' 긴 제목을 한 줄 말줄임으로 자르지 않는다 */
+@media (max-width: 759px) {
+  .pm-guide span { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical; }
+}
+/* 어두운 푸터의 흐린 글씨 */
+.site-foot { color: rgba(255, 255, 255, .72); }
+.foot-brand p, .foot-note { color: rgba(255, 255, 255, .64); }
+.copyright { color: rgba(255, 255, 255, .55); }
+/* ③ 작은 글씨 시인성 — PC는 11.5px 이상, 모바일은 9~10px대만 11px로 올린다 */
+@media (min-width: 760px) {
+  s, small, dd, .card-price s, .pm-price s, .brief-line, .pick3-hint, .g-n, .gfold-x, .p3-b,
+  .p3-p, .p3-go, .card-cat, .card-pros-lb, .rank, .allcat-rank, .allcat-n, .trust-method,
+  .trust-disc, .meta, .badge, .off, .was, .n, .logo-mark, .card-focus, .sc-months, .sc-badge,
+  .hero-kicker, .hero-cta, .hero-badge, .sb-tag, .cmpg-tag, .cmpg-meta, .pm-price-meta,
+  .count, .countrow, .allcat-meta, .fold-hint, .foot-note, .copyright, .m-tag,
+  .card .acts button, .btn-cmp, .btn-cmp span, th, .lvl, .sc-now,
+  .topbar-meta, .topbar-meta span, .hero-meta, .hero-meta b, .hero-meta span,
+  .sc-nextup, .sc-nextup b, .trust-line, .trust-line span, .trust-line b,
+  .guide-meta, .cmpg-meta, .gm-meta, .pm-price-meta, .pm-specs dt, .m-specs th,
+  .m-src, .m-price-note, .m-set .r, .m-pair .s, .m-pair button span, .guide-card .s,
+  .glance-table thead th { font-size: 11.5px !important; }
+  .p3 .p3-b { font-size: 11.5px !important; }
+}
+@media (max-width: 759px) {
+  .off, .card-focus, .allcat-rank, .allcat-n, .cmpg-tag, .sc-months, .p3-b, .g-n, .pick3-hint,
+  .rank, .card-cat, .card-pros-lb, .btn-cmp, .btn-cmp span, .lvl, .sc-now,
+  .pm-specs dt, .m-specs th, .pm-price-meta, .cmpg-meta, .guide-meta, .gm-meta,
+  .m-src, .m-price-note, .m-set .r, .m-pair .s, .m-pair button span, .guide-card .s
+  { font-size: 11px !important; }
+}
+
