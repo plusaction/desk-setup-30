@@ -978,3 +978,16 @@ s { text-decoration-thickness: 1px; }
   { font-size: 11px !important; }
 }
 
+
+/* ── 현재 위치(브레드크럼) — 이 페이지가 10개 큐레이션 사이트 중 한 곳임을 화면에서도 명시 (2026-12-15) ── */
+.crumb { padding: 10px 0 0; }
+.crumb .wrap { display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 650;
+  color: var(--sub); letter-spacing: -.01em; line-height: 1.35; }
+.crumb a { color: var(--sub); text-decoration: none; border-bottom: 1px solid transparent; }
+.crumb a:hover, .crumb a:focus-visible { color: var(--accent); border-bottom-color: currentColor; }
+.crumb-sep { opacity: .5; }
+.crumb-here { color: var(--ink-2); font-weight: 750; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.slim-body .brief-scope { margin: 0; font-size: 11.5px; line-height: 1.6; color: var(--sub); }
+.slim-body .brief-scope b { color: var(--ink-2); font-weight: 750; }
+.slim-body .brief-scope a { color: var(--accent); font-weight: 700; }
+@media (max-width: 480px) { .crumb { padding: 8px 0 0; } .crumb .wrap { font-size: 11px; } }
